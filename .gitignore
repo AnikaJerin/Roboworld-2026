@@ -16,3 +16,43 @@ bin-release/
 # Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
+
+# Python validation artifacts
+__pycache__/
+*.py[cod]
+.venv-measure/
+.cache/
+.venv*/
+SpatialForge_v11_fresh/
+checkpoints/
+third_party/
+*.zip
+*.pt
+*.pth
+*.pkl
+*.npz
+*.npy
+*.safetensors
+*.sqlite*
+*.db
+*.DS_Store
+
+# Keep the public project focused on the final result and its supporting audits.
+reports/*
+!reports/confirmed_v116_live.json
+!reports/v109_vehicle_action_critic.json
+!reports/v110_depth_vehicle.json
+!reports/v115_mps_grounding.json
+!reports/v116_independent_check.json
+!reports/v116_cumulative_validation.json
+submission_*.json
+notebooks/HAVLN_*
+
+# Curated portfolio release: representative scripts and supporting evidence.
+tools/*
+!tools/export_v116_cumulative.py
+!tools/probe_v58_multimodal_routes.py
+notebooks/
+spatialforge_v*/
+vendor/*
+!vendor/worldnav_metrics.py

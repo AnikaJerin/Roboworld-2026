@@ -1,0 +1,409 @@
+{
+  "source": "submission_v104_cumulative_improved.zip",
+  "source_sha256": "46b00e2944f2c2ff74389975cf2091788cb513e9cebda3b62ad2e66202d3c258",
+  "output_sha256": "86a47b2076c997dac4c8dd6a6feb44fb9e52da801cf89434eb36dc145927db6f",
+  "confirmed_leaderboard_base": "submission_v93_cumulative_improved.zip",
+  "confirmed_leaderboard_score": 55.145586,
+  "retained_overall_weighted_public_gain": 0.1390714907345708,
+  "new_vehicle_selector_gain": 0.1799957889142982,
+  "new_depth_curve_gain": 0.09223322389830822,
+  "new_walking_gain_overall": 0.0,
+  "cumulative_overall_weighted_public_gain": 0.41130050354717723,
+  "direct_vehicle_audit": {
+    "baseline": 69.00482244542755,
+    "candidate": 69.92839274708308,
+    "gain": 0.9235703016555324,
+    "ci95": [
+      0.531247329875606,
+      1.3311482800108885
+    ],
+    "episodes": 1500
+  },
+  "gpu_walking": {
+    "initial": 46.5235595703125,
+    "best": 46.59199905395508,
+    "history": [
+      {
+        "epoch": 1,
+        "position": 8192,
+        "held": 46.52347183227539,
+        "initial": 46.5235595703125,
+        "seconds": 345
+      },
+      {
+        "epoch": 1,
+        "position": 16384,
+        "held": 46.534019470214844,
+        "initial": 46.5235595703125,
+        "seconds": 588
+      },
+      {
+        "epoch": 1,
+        "position": 24576,
+        "held": 46.537322998046875,
+        "initial": 46.5235595703125,
+        "seconds": 841
+      },
+      {
+        "epoch": 1,
+        "position": 32768,
+        "held": 46.55125427246094,
+        "initial": 46.5235595703125,
+        "seconds": 1076
+      },
+      {
+        "epoch": 1,
+        "position": 40960,
+        "held": 46.55812454223633,
+        "initial": 46.5235595703125,
+        "seconds": 1340
+      },
+      {
+        "epoch": 1,
+        "position": 49152,
+        "held": 46.57056427001953,
+        "initial": 46.5235595703125,
+        "seconds": 1592
+      },
+      {
+        "epoch": 1,
+        "position": 57344,
+        "held": 46.572444915771484,
+        "initial": 46.5235595703125,
+        "seconds": 1841
+      },
+      {
+        "epoch": 1,
+        "position": 65536,
+        "held": 46.58226013183594,
+        "initial": 46.5235595703125,
+        "seconds": 2102
+      },
+      {
+        "epoch": 1,
+        "position": 73728,
+        "held": 46.59199905395508,
+        "initial": 46.5235595703125,
+        "seconds": 2344
+      },
+      {
+        "epoch": 1,
+        "position": 81920,
+        "held": 46.59934616088867,
+        "initial": 46.5235595703125,
+        "seconds": 2599
+      },
+      {
+        "epoch": 1,
+        "position": 82047,
+        "held": 46.59934616088867,
+        "initial": 46.5235595703125,
+        "seconds": 2644
+      },
+      {
+        "epoch": 2,
+        "position": 8192,
+        "held": 46.5973014831543,
+        "initial": 46.5235595703125,
+        "seconds": 2899
+      },
+      {
+        "epoch": 2,
+        "position": 16384,
+        "held": 46.59628677368164,
+        "initial": 46.5235595703125,
+        "seconds": 3125
+      },
+      {
+        "epoch": 2,
+        "position": 24576,
+        "held": 46.591102600097656,
+        "initial": 46.5235595703125,
+        "seconds": 3377
+      },
+      {
+        "epoch": 2,
+        "position": 32768,
+        "held": 46.595252990722656,
+        "initial": 46.5235595703125,
+        "seconds": 3610
+      },
+      {
+        "epoch": 2,
+        "position": 40960,
+        "held": 46.59724044799805,
+        "initial": 46.5235595703125,
+        "seconds": 3840
+      },
+      {
+        "epoch": 2,
+        "position": 49152,
+        "held": 46.5874137878418,
+        "initial": 46.5235595703125,
+        "seconds": 4064
+      },
+      {
+        "epoch": 2,
+        "position": 57344,
+        "held": 46.53879928588867,
+        "initial": 46.5235595703125,
+        "seconds": 4289
+      },
+      {
+        "epoch": 2,
+        "position": 65536,
+        "held": 46.48115921020508,
+        "initial": 46.5235595703125,
+        "seconds": 4510
+      },
+      {
+        "epoch": 2,
+        "position": 73728,
+        "held": 46.416526794433594,
+        "initial": 46.5235595703125,
+        "seconds": 4726
+      },
+      {
+        "epoch": 2,
+        "position": 81920,
+        "held": 46.34294128417969,
+        "initial": 46.5235595703125,
+        "seconds": 4969
+      },
+      {
+        "epoch": 2,
+        "position": 82047,
+        "held": 46.34294128417969,
+        "initial": 46.5235595703125,
+        "seconds": 5002
+      },
+      {
+        "epoch": 3,
+        "position": 8192,
+        "held": 46.21446990966797,
+        "initial": 46.5235595703125,
+        "seconds": 5221
+      },
+      {
+        "epoch": 3,
+        "position": 16384,
+        "held": 46.0649299621582,
+        "initial": 46.5235595703125,
+        "seconds": 5448
+      },
+      {
+        "epoch": 3,
+        "position": 24576,
+        "held": 45.94353103637695,
+        "initial": 46.5235595703125,
+        "seconds": 5671
+      },
+      {
+        "epoch": 3,
+        "position": 32768,
+        "held": 45.802490234375,
+        "initial": 46.5235595703125,
+        "seconds": 5893
+      },
+      {
+        "epoch": 3,
+        "position": 40960,
+        "held": 45.68206787109375,
+        "initial": 46.5235595703125,
+        "seconds": 6115
+      },
+      {
+        "epoch": 3,
+        "position": 49152,
+        "held": 45.57106018066406,
+        "initial": 46.5235595703125,
+        "seconds": 6364
+      },
+      {
+        "epoch": 3,
+        "position": 57344,
+        "held": 45.40995788574219,
+        "initial": 46.5235595703125,
+        "seconds": 6600
+      },
+      {
+        "epoch": 3,
+        "position": 65536,
+        "held": 45.23711395263672,
+        "initial": 46.5235595703125,
+        "seconds": 6814
+      },
+      {
+        "epoch": 3,
+        "position": 73728,
+        "held": 45.13020706176758,
+        "initial": 46.5235595703125,
+        "seconds": 7026
+      },
+      {
+        "epoch": 3,
+        "position": 81920,
+        "held": 44.984249114990234,
+        "initial": 46.5235595703125,
+        "seconds": 7241
+      },
+      {
+        "epoch": 3,
+        "position": 82047,
+        "held": 44.984249114990234,
+        "initial": 46.5235595703125,
+        "seconds": 7274
+      },
+      {
+        "epoch": 4,
+        "position": 8192,
+        "held": 44.80679702758789,
+        "initial": 46.5235595703125,
+        "seconds": 7489
+      },
+      {
+        "epoch": 4,
+        "position": 16384,
+        "held": 44.607261657714844,
+        "initial": 46.5235595703125,
+        "seconds": 7704
+      },
+      {
+        "epoch": 4,
+        "position": 24576,
+        "held": 44.41380310058594,
+        "initial": 46.5235595703125,
+        "seconds": 7927
+      },
+      {
+        "epoch": 4,
+        "position": 32768,
+        "held": 44.205787658691406,
+        "initial": 46.5235595703125,
+        "seconds": 8142
+      },
+      {
+        "epoch": 4,
+        "position": 40960,
+        "held": 44.04939270019531,
+        "initial": 46.5235595703125,
+        "seconds": 8366
+      },
+      {
+        "epoch": 4,
+        "position": 49152,
+        "held": 43.891319274902344,
+        "initial": 46.5235595703125,
+        "seconds": 8579
+      },
+      {
+        "epoch": 4,
+        "position": 57344,
+        "held": 43.79416275024414,
+        "initial": 46.5235595703125,
+        "seconds": 8796
+      },
+      {
+        "epoch": 4,
+        "position": 65536,
+        "held": 43.60795974731445,
+        "initial": 46.5235595703125,
+        "seconds": 9021
+      },
+      {
+        "epoch": 4,
+        "position": 73728,
+        "held": 43.44252395629883,
+        "initial": 46.5235595703125,
+        "seconds": 9269
+      },
+      {
+        "epoch": 4,
+        "position": 81920,
+        "held": 43.31011199951172,
+        "initial": 46.5235595703125,
+        "seconds": 9490
+      },
+      {
+        "epoch": 4,
+        "position": 82047,
+        "held": 43.30354309082031,
+        "initial": 46.5235595703125,
+        "seconds": 9522
+      }
+    ],
+    "parent": "v114_depth_walking",
+    "baseline_walking": 46.447621176177464,
+    "candidate_walking": 46.447621176177464,
+    "additional_walking_gain": 0.0,
+    "additional_overall_reweighted_public_gain": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "strength": 0.0,
+    "tuning": [
+      43.57820299319301,
+      43.50185575439129,
+      43.43935611352819,
+      43.278896083788645
+    ],
+    "accepted": false,
+    "seconds": 62,
+    "configuration": {
+      "source_sha256": "fc592dc74e97cc080f00f5f25c877ae9f2dcd3d403321ccd84e3047477bd2e83",
+      "prefix_signature": "3cbb9154cecb55ff4745dcce32818bd79c932ee139e9423f52396bddecb374c5",
+      "epochs": 8,
+      "batch": 64,
+      "seed": 11511,
+      "train_fit": 82047,
+      "train_held": 4287,
+      "image_size": [
+        224,
+        140
+      ],
+      "token_limit": 160,
+      "ema": 0.998,
+      "architecture": "DINOv2-Base last four blocks, MiniLM last three blocks, whole-route attention, frozen confirmed actor and full-route risk/auxiliary perception targets"
+    },
+    "scope": "Full training-fit image set; higher-resolution spatial DINOv2-Base four blocks plus three language blocks, auxiliary perception and complete-route risk. All 4287 training-held instructions select EMA checkpoint; final public tuning and exact reused public audit compare against the latest retained walking prefix. Source V70 and all vehicle improvements remain protected; hidden gain unknown."
+  },
+  "vehicle_changed_vs_v104": 6815,
+  "walking_changed_vs_v104": 0,
+  "walking_preserved": 8488,
+  "episodes": 15303,
+  "max_planar_step": 1.5003619559827133,
+  "max_abs_yaw": 0.7301539182662964,
+  "camera_format_qa": {
+    "passed": true,
+    "synthetic_canvas_exact_recovery": true,
+    "public_raw_size": [
+      1024,
+      544
+    ],
+    "public_camera_size": [
+      1024,
+      544
+    ],
+    "private_raw_size": [
+      256,
+      256
+    ],
+    "private_camera_size": [
+      256,
+      160
+    ],
+    "private_crop": [
+      0,
+      48,
+      256,
+      208
+    ],
+    "private_initial_image_only": true,
+    "note": "Depth controllers must receive the camera view, matching released reference imagery. Retained CV gains are not added again for this input-format correction."
+  },
+  "hidden_score": null,
+  "hidden_gain": null,
+  "target_two_overall_points_established": false,
+  "limitation": "Sequential increments verified together against V93 on the same reused public vehicle cohort; sector gains reweighted by test composition. Full-data GPU walking is included only if it passes the paired public gate. This does not establish a private leaderboard gain."
+}

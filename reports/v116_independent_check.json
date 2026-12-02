@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "episodes": 15303,
+  "walking_exactly_preserved": 8488,
+  "vehicle_updates_exactly_matched": 6815,
+  "retained_public_gain": 0.1390714907345708,
+  "additional_public_gain": 0.2722290128126064,
+  "cumulative_overall_weighted_public_gain": 0.41130050354717723,
+  "sha256": "86a47b2076c997dac4c8dd6a6feb44fb9e52da801cf89434eb36dc145927db6f",
+  "leaderboard_gain": null
+}
