@@ -1,6 +1,6 @@
-# SpatialForge — RoboWorld 2026 WorldNav
+# SpatialForge — RoboWorld 2026 WorldNav@ NeurIPS 2026
 
-**Rank: 24 / 122 participants (top 19.7%).** The best documented leaderboard result is **55.342852**, submission `1074427` (V116). Rank and score are reported from the participant's leaderboard record; they are not independently verified here.
+**Rank: Top 19.7%.** Submission `1074427` (V116). Rank and score are reported from the participant's leaderboard record; they are not independently verified here.
 
 This project explores open-loop, language-conditioned navigation for [RoboWorld Track 1](https://roboworld2026.github.io/track1.html). Given an initial image and a navigation instruction, the task is to predict continuous forward, lateral and yaw actions. The V116 submission contains 15,303 episode predictions.
 
