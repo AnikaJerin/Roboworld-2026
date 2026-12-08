@@ -1,0 +1,39 @@
+{
+  "baseline": 67.57783071146214,
+  "candidate": 67.59829516047819,
+  "additional_gain": 0.020464449016033653,
+  "ci95": [
+    0.006043741476771489,
+    0.034488045941128184
+  ],
+  "accepted": true,
+  "parameters": {
+    "xy": 0.98,
+    "yaw": 1.0,
+    "count": 1.0,
+    "tangent": 0.0,
+    "extent_power": 0.0,
+    "time_power": 0.95
+  },
+  "choices": [
+    0.8,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.2
+  ],
+  "proxy_tuning": [
+    69.321044921875,
+    69.5477523803711,
+    69.5787353515625,
+    69.55130004882812,
+    69.48021697998047,
+    69.37403106689453,
+    69.1164779663086
+  ],
+  "exact_tuning_gain": 0.027359054309831585,
+  "selected_time_power": 0.95,
+  "scope": "Timing warp applied after retained curve geometry, decoded to the same action count. Selected only on public tuning; exact official paired audit. Public reused, hidden unknown."
+}

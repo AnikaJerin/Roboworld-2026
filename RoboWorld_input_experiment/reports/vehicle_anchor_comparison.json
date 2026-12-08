@@ -1,0 +1,8 @@
+{
+  "episodes": 6815,
+  "identical": 0,
+  "different_lengths": 0,
+  "mean_abs_action_diff_same_length": 8.204930996677441e-07,
+  "max_abs_action_diff_same_length": 1.1648373879902252e-05,
+  "scope": "Vehicle anchor regenerated from test instructions and prepared initial-image features; compared with historical V85."
+}

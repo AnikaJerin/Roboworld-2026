@@ -1,0 +1,24 @@
+{
+  "incremental": {
+    "shape_mismatches": 0,
+    "max_abs_difference": 0.0,
+    "exact": 6815
+  },
+  "critic": {
+    "shape_mismatches": 0,
+    "max_abs_difference": 0.0,
+    "exact": 6815
+  },
+  "depth": {
+    "shape_mismatches": 0,
+    "max_abs_difference": 0.0,
+    "exact": 6815
+  },
+  "final_vehicle_predictions": {
+    "shape_mismatches": 0,
+    "max_abs_difference": 0.0,
+    "exact": 6815
+  },
+  "episodes": 6815,
+  "inputs": "Saved V93 and V85 predictions, test and validation-derived features; not a complete replay from test inputs."
+}

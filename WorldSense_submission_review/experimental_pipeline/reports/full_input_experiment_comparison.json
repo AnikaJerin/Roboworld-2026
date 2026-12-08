@@ -1,0 +1,10 @@
+{
+  "candidate_episodes": 15303,
+  "reference_episodes": 15303,
+  "matching_episode_ids": 15303,
+  "identical_trajectories": 0,
+  "same_action_count": 9070,
+  "mean_absolute_action_difference_same_length": 0.0070581777838728006,
+  "valid_finite_action_shapes": true,
+  "scope": "Trajectory comparison only. This does not establish competition score."
+}

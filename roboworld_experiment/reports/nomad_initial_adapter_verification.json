@@ -1,0 +1,1 @@
+{"single_frame_replay_max_error": 7.152557373046875e-06, "masked_goal_invariance_max_error": 0.0, "inputs": "Only I0, repeated as temporal context; no goal or future image"}

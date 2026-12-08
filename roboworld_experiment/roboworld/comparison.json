@@ -1,0 +1,16 @@
+{
+  "candidate_episodes": 15303,
+  "reference_episodes": 15303,
+  "matching_episode_ids": 15303,
+  "identical_trajectories": 8488,
+  "same_action_count": 15283,
+  "mean_absolute_action_difference_same_length": 0.0014847411672408062,
+  "valid_finite_action_shapes": true,
+  "scope": "Trajectory comparison only. This does not establish competition score.",
+  "changed_trajectories": 6815,
+  "different_action_count": 20,
+  "equal_length_absolute_action_difference_median": 4.6795438688684854e-05,
+  "equal_length_absolute_action_difference_p95": 0.006670932359571696,
+  "equal_length_absolute_action_difference_max": 0.08349005572731294,
+  "changed_equal_length_mean_absolute_difference": 0.00291924957648249
+}

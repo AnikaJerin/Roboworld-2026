@@ -1,0 +1,7 @@
+{
+  "episodes": 767,
+  "walking_replacement_score": 45.204279894348396,
+  "recorded_incumbent_score": 46.447621233661195,
+  "difference": -1.2433413393127992,
+  "scope": "Public walking audit; replacement model uses re-encoded bootstrap images and teacher targets, not original weights."
+}

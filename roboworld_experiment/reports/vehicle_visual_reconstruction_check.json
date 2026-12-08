@@ -1,0 +1,26 @@
+{
+  "historical_baseline": 61.75025169083734,
+  "reconstructed_baseline": 61.75025169083734,
+  "historical_candidate": 65.03679811588813,
+  "reconstructed_candidate": 65.03678122219841,
+  "absolute_candidate_difference": 1.6893689718244786e-05,
+  "historical_selection": [
+    "all",
+    4.0,
+    30.0,
+    [
+      "xy",
+      1.0
+    ]
+  ],
+  "reconstructed_selection": [
+    "all",
+    4.0,
+    30.0,
+    [
+      "xy",
+      1.0
+    ]
+  ],
+  "source": "Recorded console output 2026-11-27T13:57:10.576Z; public validation, not test score."
+}

@@ -1,0 +1,10 @@
+{
+  "command": "python -m tools.train_walking_from_bootstrap --output /private/tmp/worldnav_training_verified.pt",
+  "working_directory": "separate directory; package supplied through PYTHONPATH",
+  "device": "Apple Metal",
+  "epochs": 12,
+  "elapsed_seconds_approx": 75,
+  "best_held_loss": 0.013399570947512984,
+  "selected_state_exactly_matches_supplied_walking_checkpoint": true,
+  "scope": "Walking checkpoint only; packaged precomputed inputs; not the full original competition training pipeline."
+}

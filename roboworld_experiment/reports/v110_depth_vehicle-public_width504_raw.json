@@ -1,0 +1,12 @@
+{
+  "domain": "vehicle-public",
+  "rows": 4500,
+  "unique_images": 1500,
+  "new_images": 1500,
+  "width": 504,
+  "seconds": 68,
+  "folder": "/Users/anika/Documents/Roboworld-2026/roboworld_experiment/.cache/v110_depth/c235e08d5827ffa18881",
+  "initial_images_only": true,
+  "camera_crop": false,
+  "device": "mps"
+}

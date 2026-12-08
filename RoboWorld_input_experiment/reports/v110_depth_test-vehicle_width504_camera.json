@@ -1,0 +1,12 @@
+{
+  "domain": "test-vehicle",
+  "rows": 6815,
+  "unique_images": 2276,
+  "new_images": 2276,
+  "width": 504,
+  "seconds": 81,
+  "folder": "/Users/anika/Documents/Roboworld-2026/RoboWorld_input_experiment/.cache/v110_depth/d5562afa8bb59c49fa9c",
+  "initial_images_only": true,
+  "camera_crop": true,
+  "device": "mps"
+}

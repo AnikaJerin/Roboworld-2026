@@ -1,0 +1,7 @@
+{
+  "episodes": 15303,
+  "exact_trajectories": 15303,
+  "different_shapes": 0,
+  "max_absolute_action_difference": 0.0,
+  "scope": "First run and CPU-controlled high-resolution rerun; other prepared caches reused."
+}

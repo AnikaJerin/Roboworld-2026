@@ -1,0 +1,8 @@
+{
+  "episodes": 15303,
+  "identical": 15303,
+  "same_action_counts": 15303,
+  "mean_absolute_difference": 0.0,
+  "max_absolute_difference": 0.0,
+  "scope": "Prepared-folder rerun using previously computed test features, public backbone files, and supplied fitted weights."
+}

@@ -1,0 +1,7 @@
+{
+  "model": "spatial-token-bestof4-v1",
+  "data_revision": "ecf02ef425398b3cf5bd76a729fae1edd928ed98",
+  "microbatch": 4,
+  "accumulate": 8,
+  "seed": 2026
+}

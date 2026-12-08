@@ -1,0 +1,13 @@
+{
+  "submitted_json_sha256": "69d4471c06f87db63a4bf2aa6b20ddfc5fa534933f64e6f68f738bf02e02829b",
+  "download_archive_sha256": "86a47b2076c997dac4c8dd6a6feb44fb9e52da801cf89434eb36dc145927db6f",
+  "submitted_json_matches_archive": true,
+  "episodes": 15303,
+  "invalid_episodes": [],
+  "identical_to_submitted": 0,
+  "different_from_submitted": 15303,
+  "same_action_count": 9070,
+  "mean_absolute_action_difference_same_length": 0.007058252873813284,
+  "interpretation": "Action differences do not establish leaderboard score; source model is an experimentally reconstructed pipeline.",
+  "earlier_replay": "Previous documented full official input run and relocated prepared-feature run; not repeated in this check."
+}

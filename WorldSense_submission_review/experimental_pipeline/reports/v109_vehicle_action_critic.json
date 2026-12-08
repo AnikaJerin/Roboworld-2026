@@ -1,0 +1,20 @@
+{
+  "baseline_v104_vehicle": 69.31710579432134,
+  "candidate": 69.7212841593625,
+  "additional_vehicle_gain": 0.40417836504116006,
+  "additional_overall_reweighted_public_gain": 0.1799957889142982,
+  "ci95": [
+    0.1613708346847148,
+    0.6681703644317332
+  ],
+  "strength": 0.5,
+  "tuning": [
+    70.77060283033836,
+    70.86438145780329,
+    70.95487854092289,
+    70.82741896677196
+  ],
+  "accepted": true,
+  "seconds": 110,
+  "scope": "Counterfactual complete-route metric gains trained on strict nested image/group-out base85 teachers with enhanced own-input/reference confidence features. Conditional candidates only blend into the retained V104; public tuning strength and exact reused public paired audit. Previously retained gains preserved in the source, private score unknown."
+}

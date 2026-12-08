@@ -1,0 +1,7 @@
+# RoboWorld experiment
+
+`test.json` contains 15,303 predictions. It was assembled from the saved V93 submission, applying newly fitted vehicle corrections to 6,815 episodes. The other 8,488 predictions were retained from V93. The saved V85 submission supplies the vehicle anchor trajectories used by the correction models. These are prediction archives, so the present pipeline does not yet generate every trajectory from the official test inputs alone.
+
+`weights/` contains the fitted cumulative controller, vehicle model, action critic, depth-bend model, and visual reference model used in this experiment. They were fitted after the competition using the recovered scripts and released data; they are not established to be the original submission weights. The vehicle reference models use validation-unseen trajectory labels as references. Competition eligibility for this use must be established with the organizers.
+
+`comparison.json` compares these predictions with the saved V116 submission. The comparison does not measure the hidden competition score. Public-validation replay results and details of the feature rebuild are in the parent experiment's `reports/` directory. Source code and intermediate files used for the rebuild are in the parent experiment's `tools/`, `spatialforge_v14/`, `spatialforge_v86/`, and `.cache/` directories. The external V85 and V93 archives and public pretrained model files are also required by the current scripts.

@@ -1,0 +1,9 @@
+{
+  "vehicle_episodes": 1500,
+  "vehicle_score": 35.26014676652699,
+  "walking_held_episodes": 382,
+  "walking_score": 41.42024296021319,
+  "weighted_validation_estimate": 38.676921025953796,
+  "weights": "Prior reported test composition: walking 8488, vehicle 6815",
+  "limitation": "Validation-based estimate only, not a hidden leaderboard score; walking and vehicle splits differ and labels are used only for evaluation."
+}

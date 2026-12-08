@@ -1,0 +1,37 @@
+{
+  "tune_count": 385,
+  "held_count": 382,
+  "selected": {
+    "weight": 0.5,
+    "tune": 42.47729541765157,
+    "held": 41.42024296021319
+  },
+  "candidates": [
+    {
+      "weight": 0,
+      "tune": 39.677395627831835,
+      "held": 38.40648340688812
+    },
+    {
+      "weight": 0.25,
+      "tune": 42.09209324162396,
+      "held": 40.614731196231496
+    },
+    {
+      "weight": 0.5,
+      "tune": 42.47729541765157,
+      "held": 41.42024296021319
+    },
+    {
+      "weight": 0.75,
+      "tune": 41.16462843354297,
+      "held": 41.06737248513799
+    },
+    {
+      "weight": 1,
+      "tune": 38.287387830449354,
+      "held": 39.09358533876978
+    }
+  ],
+  "method": "Image-group-disjoint split of previously defined walking audit; tuning for weight only."
+}

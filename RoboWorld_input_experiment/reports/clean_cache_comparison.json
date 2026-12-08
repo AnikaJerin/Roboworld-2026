@@ -1,0 +1,19 @@
+{
+  "clean_cache_vs_first_run": {
+    "episodes": 15303,
+    "matching_ids": 15303,
+    "identical_trajectories": 95,
+    "same_action_count": 15303,
+    "mean_absolute_action_difference_same_length": 6.705669999619914e-07,
+    "max_absolute_action_difference_same_length": 0.0015199698153251853
+  },
+  "clean_cache_vs_v116": {
+    "episodes": 15303,
+    "matching_ids": 15303,
+    "identical_trajectories": 0,
+    "same_action_count": 9070,
+    "mean_absolute_action_difference_same_length": 0.007058252873813195,
+    "max_absolute_action_difference_same_length": 1.4076650509583168
+  },
+  "scope": "The clean-cache run uses newly rebuilt models; differences are action values, not score differences."
+}

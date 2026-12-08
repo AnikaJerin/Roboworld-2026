@@ -1,0 +1,959 @@
+{
+  "added": [
+    {
+      "name": "probe_v35_metric_walking.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "audit_v22_place_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_archive_v2.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_navigation_vehicle_export.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_notebook.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_text_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v37_pretrained_adaptation.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "download_mobileclip_checkpoint.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_mobileclip_word_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "audit_domain_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v12.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v45_instruction_context.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "v12_zip_only_ensemble.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_v20_vehicle_candidate.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v9.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "generate_measured_submission.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "refresh_v57_package.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_joint_visual_route_energy.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v69_native_decoder_risk.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v18.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v13.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_vehicle_visual_features.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_omnivla_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_training_route_energy.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v20_domain_utility.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v8.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_metric_utility_manifold.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v10_selection_audit.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_notebook_metric_decision.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v56_curvature_policy.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "audit_v11_cached_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v23_autoregressive_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_nomad_initial_features.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_linear_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_source_motion_policy.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_domain_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_v20_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_vehicle_language_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_anchored_components.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "nomad_initial_encoder.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v21_grounded_energy.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_measured_fast.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v68_structured_route_posterior.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "differentiable_official_heading.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_calibration_v2.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v28_incumbent_calibration.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_v40_visual_routing_refit.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v8_refinement.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v7.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_v37_seen_inputs.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v48_route_transport.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v50_continuous_planning.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_v60_metric_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v12.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v26_incumbent_risk.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_v72_correct_route_rewards.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_shape_distribution.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_v23_route_decision.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v42_domain_stopping.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_v21_grounded_energy.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v30_t4_pilot.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_vehicle_visual_kernel.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v13.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_v27_energy_ensemble.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v9_export.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_v67_highres_joint_prefix.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_v25_matched_decoding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_measured_fast.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "fetch_worldnav_test_inputs.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "pilot_v22_visual_finetune.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_test_navigation_inputs.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_vehicle_heading_consistency.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_measured_fast_v2.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v21_matched_pool.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_navigation_grounded_vehicle.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_v19_paired.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_mobileclip_dense.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_calibration_v2.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v14_1.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v8_refinement.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_stopping_distribution.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v62_continuous_ensemble.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_source_component_correction.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v58_multimodal_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v6.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v71_grounded_official_risk.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v51_turning_domain_expert.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v72_corrected_route_critic.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v31_expanded_vehicle.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_navigation_text.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "audit_v40_walking_failures.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_navigation_pretrained_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_training_refinement_stack.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v10.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v9.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v47_native_navigation.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v46_route_context.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v29_final_route_decision.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "measure_v18_action_vocabulary.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v67_highres_joint_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_v19_verified.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_visual_atlas.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "omnivla_navigation_encoder.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v14.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "navigation_image_inputs.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "train_v20_wide_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "fetch_lelan_checkpoint.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v33_expanded_walking.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v66_safe_route_improvement.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v49_turn_plan.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_metric_route_kernel.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_checkpoint_recovery.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "fetch_nomad_checkpoint.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_current_worldnav_scoring.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_v73_perception_outputs.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v55_word_image_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v11_export.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_v54_highres_vehicle.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_v52_highres_vehicle.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "train_v24_onpolicy_critic.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_v55_word_context.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v11.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_complete_route_dictionary.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v10.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v32_joint_vehicle_refit.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "export_context_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_calibration_v2.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_spatial_route_energy.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_visual_navigation_adaptation.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_metric_stopping_posterior.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v41_domain_route_critic.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v20_localized_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_navigation_route_utilities.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v71.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_mobileclip_route_modes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v14.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v74_perception_route_fusion.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_anchored_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "fetch_omnivla_edge.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "train_v27_energy_ensemble.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v70_exact_heading_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v14_1.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_grounded_stopping_signal.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v57_joint_lora.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v7.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_lowram.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "refine_v23_metric_risk.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v38_visual_routing.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "reproduce_measured_fast.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_notebook.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_anchored_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v15_vehicle_expected_utility.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "paired_route_utility.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "run_full_context_grounding.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v6.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v8_validation.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v18_notebook.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v11.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "audit_v22_candidate_ceiling.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_walking_canvas_repair.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_complete_route_flow.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v61_joint_language_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_v6_lowram.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "audit_route_utility_labels.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "prepare_mobileclip_tokens.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "verify_v10_policy.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v65_joint_patch_routes.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v20_vehicle_rbf.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "build_checkpoint_fix.py",
+      "source": "reconstructed_from_earlier_chat"
+    },
+    {
+      "name": "probe_v98_cumulative_reference_features.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v110_depth_vehicle.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "export_v93_cumulative_improved.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "verify_v112_mps_grounding.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_cumulative_vehicle_refined.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "check_v93_submission.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v101_spatial_adapter.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v119_seen_extent.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v124_walking_duration.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "vehicle_cumulative_inputs.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v125_seen_route_predictor.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "export_v104_cumulative_improved.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v118_walking_ensembles.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_cumulative_selection.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "finalize_v86_package.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "download_v110_outdoor_depth.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v126_repeated_trust.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_cumulative_grounding.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "extract_v110_depth_features.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "evaluate_v128_navgpt_pilot.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v123_paraphrase_distillation.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "cumulative_routes.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v117_vehicle_timing.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "verify_v86_full_spatial.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v107_held_walking_critic.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v120_domain_walking.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "train_v115_mps_grounding.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v97_duration.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v91_walking_posterior.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "export_v90_posterior_candidate.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v111_depth_walking.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "export_v121_vehicle_calibration.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v87_vehicle_posterior.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "export_cumulative_best.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "build_v86_full_spatial.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v95_weighted_extent.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v122_held_bend.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "prepare_v109_vehicle.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "check_v112_local_accelerator.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v105_full_walking_critic.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v100_walking_spatial_correction.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v94_adaptive_posterior.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "export_v116_cumulative.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "prepare_v104_vehicle.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v88_posterior_risk.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v92_diverse_vehicle.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "evaluate_v70_rebuilt.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v89_nested_metric_vehicle.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_cumulative_vehicle_shape.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "merge_colab_with_retained_vehicle.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v99_walking_mixture.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v106_expanded_walking_critic.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_cumulative_vehicle_timing.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "prepare_v110_vehicle.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "export_v70_heading_experimental.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "retain_v109_submission.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_cumulative_vehicle.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_cumulative_calibration.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v127_calibrated_critic.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_cumulative_actor.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "check_v104_submission.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "download_v128_navgpt.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v121_vehicle_calibration.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v128_navgpt_pilot.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "prepare_v106_walking.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v103_indomain_walking_posterior.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v96_weighted_bend.py",
+      "source": "reconstructed_from_session"
+    },
+    {
+      "name": "probe_v109_vehicle_action_critic.py",
+      "source": "reconstructed_from_session"
+    }
+  ],
+  "conflicting_versions_preserved_separately": [
+    {
+      "name": "cache_vehicle_initial_images.py",
+      "source": "reconstructed_from_earlier_chat"
+    }
+  ],
+  "note": "Copies of recovered snapshots, not verified identical to final submission. Existing files not overwritten."
+}

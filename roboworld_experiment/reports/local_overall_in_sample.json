@@ -1,0 +1,9 @@
+{
+  "walking_episodes": 767,
+  "walking_score": 45.204279894348396,
+  "vehicle_episodes": 1500,
+  "vehicle_score_in_sample": 82.65896733401532,
+  "pooled_score": 69.98682561975659,
+  "test_mix_weighted_score": 61.88425734330155,
+  "scope": "In-sample diagnostic: vehicle validation trajectories are in the reference bank and fitted models, including the query itself. Do not interpret as an unbiased validation score or leaderboard estimate."
+}

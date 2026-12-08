@@ -1,0 +1,3250 @@
+{
+  "files": {
+    "tools/build_notebook.py": {
+      "timestamp": "2026-11-14T06:38:12.840Z",
+      "source": "logged heredoc",
+      "sha256": "c14aed49ac5f05faedd57967cb413729db175fa91bcc342fc96afed3efa2eb8d",
+      "bytes": 23752,
+      "sha256_after_logged_updates": "c14aed49ac5f05faedd57967cb413729db175fa91bcc342fc96afed3efa2eb8d"
+    },
+    "tools/verify_notebook.py": {
+      "timestamp": "2026-11-14T06:40:02.417Z",
+      "source": "logged heredoc",
+      "sha256": "3e8b79133b8c17a2367a445cac45b789f546fe9b3e890c7bfaf4daed511e862f",
+      "bytes": 3811,
+      "sha256_after_logged_updates": "3e8b79133b8c17a2367a445cac45b789f546fe9b3e890c7bfaf4daed511e862f"
+    },
+    "tools/build_v6.py": {
+      "timestamp": "2026-11-14T07:06:16.942Z",
+      "source": "logged heredoc",
+      "sha256": "0bf547755801babef31d32a8f63d5f3da741e09e5e7b7f483b8df8c2ad082ba2",
+      "bytes": 13294,
+      "sha256_after_logged_updates": "0bf547755801babef31d32a8f63d5f3da741e09e5e7b7f483b8df8c2ad082ba2"
+    },
+    "tools/verify_v6.py": {
+      "timestamp": "2026-11-14T07:09:52.135Z",
+      "source": "logged heredoc",
+      "sha256": "cb7e019ad61418d594ab058f73cbdebd13a7c657aba7814f2e0eede98325a875",
+      "bytes": 2036,
+      "sha256_after_logged_updates": "cb7e019ad61418d594ab058f73cbdebd13a7c657aba7814f2e0eede98325a875"
+    },
+    "tools/build_v6_lowram.py": {
+      "timestamp": "2026-11-14T09:19:13.422Z",
+      "source": "logged heredoc",
+      "sha256": "7e843110f30e489395ce7f4249e74e3b25e582f9a270b6776a1d09f129d633a3",
+      "bytes": 9829,
+      "sha256_after_logged_updates": "7e843110f30e489395ce7f4249e74e3b25e582f9a270b6776a1d09f129d633a3"
+    },
+    "tools/verify_lowram.py": {
+      "timestamp": "2026-11-14T09:19:48.012Z",
+      "source": "logged heredoc",
+      "sha256": "4bac7ff06805f01f7debf438410aceee934e5db213678b0082d000f91103ced5",
+      "bytes": 2462,
+      "sha256_after_logged_updates": "4bac7ff06805f01f7debf438410aceee934e5db213678b0082d000f91103ced5"
+    },
+    "tools/build_checkpoint_fix.py": {
+      "timestamp": "2026-11-14T10:47:59.516Z",
+      "source": "logged heredoc",
+      "sha256": "1bddf1182ba5263ddd40cc297a695ea4e5674ba979cc262f1613d388de83a28f",
+      "bytes": 2124,
+      "sha256_after_logged_updates": "1bddf1182ba5263ddd40cc297a695ea4e5674ba979cc262f1613d388de83a28f"
+    },
+    "tools/verify_checkpoint_recovery.py": {
+      "timestamp": "2026-11-14T10:48:22.051Z",
+      "source": "logged heredoc",
+      "sha256": "9551b63e6d28f627a8865921b6e83cdbfc1244a03c2e030b18cc59dd8c566566",
+      "bytes": 2450,
+      "sha256_after_logged_updates": "9551b63e6d28f627a8865921b6e83cdbfc1244a03c2e030b18cc59dd8c566566"
+    },
+    "spatialforge_v7/model.py": {
+      "timestamp": "2026-11-14T11:01:00.761Z",
+      "source": "logged heredoc",
+      "sha256": "02e368a99ccc3e79b391d94f472c497c488c4f493e595259c44c3c4b13e514f1",
+      "bytes": 5007,
+      "sha256_after_logged_updates": "02e368a99ccc3e79b391d94f472c497c488c4f493e595259c44c3c4b13e514f1"
+    },
+    "spatialforge_v7/features.py": {
+      "timestamp": "2026-11-14T11:02:36.747Z",
+      "source": "logged heredoc",
+      "sha256": "683d38b5f446a7b30ae60bff90c7995cf9f7ba87caf94fb2181dc4c79524fa6c",
+      "bytes": 8050,
+      "sha256_after_logged_updates": "683d38b5f446a7b30ae60bff90c7995cf9f7ba87caf94fb2181dc4c79524fa6c"
+    },
+    "spatialforge_v7/checkpoints.py": {
+      "timestamp": "2026-11-14T11:03:43.966Z",
+      "source": "logged heredoc",
+      "sha256": "73f46bc24198a556fa8dfc85f07d521f611648aa4e27cf4b65782e0f77e1e7ba",
+      "bytes": 3900,
+      "sha256_after_logged_updates": "73f46bc24198a556fa8dfc85f07d521f611648aa4e27cf4b65782e0f77e1e7ba"
+    },
+    "spatialforge_v7/training.py": {
+      "timestamp": "2026-11-14T11:03:43.966Z",
+      "source": "logged heredoc",
+      "sha256": "f697990841db73be1f180e559cb3a350f8005d057ae563430b0f020d92b63789",
+      "bytes": 6114,
+      "sha256_after_logged_updates": "e53444eb60416bef3d1c9a5edcefbd0feba649f40ff9dd40ffc2ff5ef70a1639"
+    },
+    "spatialforge_v7/evaluation.py": {
+      "timestamp": "2026-11-14T11:04:45.877Z",
+      "source": "logged heredoc",
+      "sha256": "8282a67dd29df98c2974e3aec054bfc950ac4deb780afe91701f5a932301efd7",
+      "bytes": 5580,
+      "sha256_after_logged_updates": "8282a67dd29df98c2974e3aec054bfc950ac4deb780afe91701f5a932301efd7"
+    },
+    "spatialforge_v7/export.py": {
+      "timestamp": "2026-11-14T11:04:45.877Z",
+      "source": "logged heredoc",
+      "sha256": "ad83c30b6adc6b1819bbd4959d60c98702514e9e6a1eddf7ed52dbd57abcc569",
+      "bytes": 3294,
+      "sha256_after_logged_updates": "ad83c30b6adc6b1819bbd4959d60c98702514e9e6a1eddf7ed52dbd57abcc569"
+    },
+    "tools/build_v7.py": {
+      "timestamp": "2026-11-14T11:07:27.711Z",
+      "source": "logged heredoc",
+      "sha256": "a3760f2ab514ce4ee0ee16294b6ec4241a0bff39b3c7ea4c42539d8c5cd30e5e",
+      "bytes": 15479,
+      "sha256_after_logged_updates": "a3760f2ab514ce4ee0ee16294b6ec4241a0bff39b3c7ea4c42539d8c5cd30e5e"
+    },
+    "tools/verify_v7.py": {
+      "timestamp": "2026-11-14T11:08:16.723Z",
+      "source": "logged heredoc",
+      "sha256": "067103d1d5da9071720e2d0cb7b9caf45631435e8b05a19082dad4551a3d6f1a",
+      "bytes": 4842,
+      "sha256_after_logged_updates": "067103d1d5da9071720e2d0cb7b9caf45631435e8b05a19082dad4551a3d6f1a"
+    },
+    "spatialforge_v7/archive.py": {
+      "timestamp": "2026-11-16T12:19:57.157Z",
+      "source": "logged heredoc",
+      "sha256": "170380a2ad8ce2f739e5817240315977faa082ff7e273d06e1430ffdee22256b",
+      "bytes": 5041,
+      "sha256_after_logged_updates": "170380a2ad8ce2f739e5817240315977faa082ff7e273d06e1430ffdee22256b"
+    },
+    "tools/build_v71.py": {
+      "timestamp": "2026-11-16T12:19:57.157Z",
+      "source": "logged heredoc",
+      "sha256": "c57392e688e1d6760b1d0c78af2f4d52dc5eb66e5ea3df1d1cc1b4d12a121f8a",
+      "bytes": 1174,
+      "sha256_after_logged_updates": "c57392e688e1d6760b1d0c78af2f4d52dc5eb66e5ea3df1d1cc1b4d12a121f8a"
+    },
+    "tools/verify_archive_v2.py": {
+      "timestamp": "2026-11-16T12:21:19.743Z",
+      "source": "logged heredoc",
+      "sha256": "e62d714d09c27b7c1bb5b308f3c5d5168e5947ceed46666b7d9245198bf0b2af",
+      "bytes": 4511,
+      "sha256_after_logged_updates": "e62d714d09c27b7c1bb5b308f3c5d5168e5947ceed46666b7d9245198bf0b2af"
+    },
+    "spatialforge_v8/diagnostics.py": {
+      "timestamp": "2026-11-16T14:00:03.011Z",
+      "source": "logged heredoc",
+      "sha256": "be113c297b17a3fe20c9cb21d436a01ed559e38af4c2b0bac1b61fb37eaf92e0",
+      "bytes": 11825,
+      "sha256_after_logged_updates": "be113c297b17a3fe20c9cb21d436a01ed559e38af4c2b0bac1b61fb37eaf92e0"
+    },
+    "tools/build_v8.py": {
+      "timestamp": "2026-11-16T14:01:33.495Z",
+      "source": "logged heredoc",
+      "sha256": "4db0a12d42ce1b6c4496508b72701a04769587fe720456fe9c33fe79cb0272cf",
+      "bytes": 10348,
+      "sha256_after_logged_updates": "4db0a12d42ce1b6c4496508b72701a04769587fe720456fe9c33fe79cb0272cf"
+    },
+    "spatialforge_v8/refinement.py": {
+      "timestamp": "2026-11-16T14:06:05.779Z",
+      "source": "logged heredoc",
+      "sha256": "9df62a673a846ee50b45af9860507739843c2fa6b55f042a6a95534cff17a88f",
+      "bytes": 3409,
+      "sha256_after_logged_updates": "9df62a673a846ee50b45af9860507739843c2fa6b55f042a6a95534cff17a88f"
+    },
+    "spatialforge_v8/validation.py": {
+      "timestamp": "2026-11-16T14:07:33.362Z",
+      "source": "logged heredoc",
+      "sha256": "a3d7bf3128304d1837da455d91bc60c9e4d24a21e2f0a19a29d6c6c260253b3e",
+      "bytes": 4958,
+      "sha256_after_logged_updates": "a3d7bf3128304d1837da455d91bc60c9e4d24a21e2f0a19a29d6c6c260253b3e"
+    },
+    "tools/build_v8_refinement.py": {
+      "timestamp": "2026-11-16T14:09:13.903Z",
+      "source": "logged heredoc",
+      "sha256": "e939c36a202f9ab21a95f0de349bb6d0bbc1df1c01e7c8949ee2a794d5e51206",
+      "bytes": 12933,
+      "sha256_after_logged_updates": "e939c36a202f9ab21a95f0de349bb6d0bbc1df1c01e7c8949ee2a794d5e51206"
+    },
+    "tools/verify_v8_refinement.py": {
+      "timestamp": "2026-11-16T14:10:52.044Z",
+      "source": "logged heredoc",
+      "sha256": "c3ce7b5980aad91c9153d67b5001a29b6c3a0caed2ec996d0decbfaf409c7e56",
+      "bytes": 5333,
+      "sha256_after_logged_updates": "c3ce7b5980aad91c9153d67b5001a29b6c3a0caed2ec996d0decbfaf409c7e56"
+    },
+    "tools/verify_v8_validation.py": {
+      "timestamp": "2026-11-16T14:17:08.798Z",
+      "source": "logged heredoc",
+      "sha256": "fd1e89f305e2cb583e26f41901bef7008d72503fbca67353a40e6f68f1aaab9e",
+      "bytes": 3161,
+      "sha256_after_logged_updates": "fd1e89f305e2cb583e26f41901bef7008d72503fbca67353a40e6f68f1aaab9e"
+    },
+    "spatialforge_v9/grounding.py": {
+      "timestamp": "2026-11-17T13:10:20.224Z",
+      "source": "logged heredoc",
+      "sha256": "8ea4dd0167e26c7d90b3a23e593a5f2d004be4c9310ef74585888d5b22c6d00e",
+      "bytes": 7009,
+      "sha256_after_logged_updates": "6b3462266cb61140080c86fdd87de25abad44c6e4431e4c05daf6dde41998233"
+    },
+    "spatialforge_v9/model.py": {
+      "timestamp": "2026-11-17T13:10:20.224Z",
+      "source": "logged heredoc",
+      "sha256": "3003cc4f0850ad0e790acc6cde6e29606947311769d6c2a28e144c0c5c6e11e6",
+      "bytes": 3768,
+      "sha256_after_logged_updates": "3003cc4f0850ad0e790acc6cde6e29606947311769d6c2a28e144c0c5c6e11e6"
+    },
+    "spatialforge_v9/training.py": {
+      "timestamp": "2026-11-17T13:13:35.421Z",
+      "source": "logged heredoc",
+      "sha256": "25f20ced95b92bd98899a7c0e013d4bae7ff4a8745044dc2b0fc6071315c84ca",
+      "bytes": 7769,
+      "sha256_after_logged_updates": "25f20ced95b92bd98899a7c0e013d4bae7ff4a8745044dc2b0fc6071315c84ca"
+    },
+    "spatialforge_v9/evaluation.py": {
+      "timestamp": "2026-11-17T13:17:18.957Z",
+      "source": "logged heredoc",
+      "sha256": "fdd7624ad8e317d1f12aeb050c05f09ef3d1e22ce8c24f22e4e451f60e605bde",
+      "bytes": 9080,
+      "sha256_after_logged_updates": "b8ca6dc2afd384364c1602c9691732395eded4fd3744072faaaf786e51cfdd01"
+    },
+    "spatialforge_v9/export.py": {
+      "timestamp": "2026-11-17T13:21:13.382Z",
+      "source": "logged heredoc",
+      "sha256": "ea3b6ee118e29390eab354f960426db7c27355847a123c31ae73d0ddb0c199fb",
+      "bytes": 3711,
+      "sha256_after_logged_updates": "ea3b6ee118e29390eab354f960426db7c27355847a123c31ae73d0ddb0c199fb"
+    },
+    "tools/build_v9.py": {
+      "timestamp": "2026-11-17T13:21:13.382Z",
+      "source": "logged heredoc",
+      "sha256": "63c86c8d53986479ad5ed07efc3fc52d66a96d0f4b7203a297c0460ca2d1fcbc",
+      "bytes": 16351,
+      "sha256_after_logged_updates": "89b72a1a966a63255a582364f32d0ca91f28920cab0c5cb15db55774b32c3863"
+    },
+    "tools/verify_v9.py": {
+      "timestamp": "2026-11-17T13:36:03.721Z",
+      "source": "logged add patch",
+      "sha256": "384ab872f89ec5d12cf9acbdf822444d8c42b31e6b07390e6d80a1ad0453b630",
+      "bytes": 6541,
+      "sha256_after_logged_updates": "c6880d51eb7cec1614b7df008e58fc64ba9c6e6c0fc9c714a7c9ebcaf840a0a3"
+    },
+    "tools/verify_v9_export.py": {
+      "timestamp": "2026-11-18T10:56:07.257Z",
+      "source": "logged add patch",
+      "sha256": "3aa4f2d408cba6c2292b492a8fd77a6c350966687e7ce1e86570c4b2306af3b8",
+      "bytes": 4160,
+      "sha256_after_logged_updates": "3aa4f2d408cba6c2292b492a8fd77a6c350966687e7ce1e86570c4b2306af3b8"
+    },
+    "spatialforge_v10/features.py": {
+      "timestamp": "2026-11-18T11:03:15.354Z",
+      "source": "logged add patch",
+      "sha256": "4199c99a9e7772de7797d4f251772d533264562ed75b6afc869fd91d2a2c0174",
+      "bytes": 6255,
+      "sha256_after_logged_updates": "8ea95e1f2397fb8634c9cc53d32dd80311535f2682e5bf8590ae1495fd22c5d2"
+    },
+    "spatialforge_v10/candidates.py": {
+      "timestamp": "2026-11-18T11:03:15.354Z",
+      "source": "logged add patch",
+      "sha256": "e9166aade11d3bd085a5c6ab93189092eea5e91a3d918b129a77904491b014b9",
+      "bytes": 4791,
+      "sha256_after_logged_updates": "d03dda7226b270a09b8d908df375882d8274f218306ada7e6c8c80f2688adc99"
+    },
+    "spatialforge_v10/critic.py": {
+      "timestamp": "2026-11-18T11:04:36.399Z",
+      "source": "logged add patch",
+      "sha256": "0e5069c9b8ae8aedc28b92df23eb816b228fe92f03b3376db040ad024ecb5383",
+      "bytes": 12197,
+      "sha256_after_logged_updates": "1ffb5b99e7088bd4b99e689ebbf229ddc742c856fe660bccd8526cbc13c83b62"
+    },
+    "spatialforge_v10/evaluation.py": {
+      "timestamp": "2026-11-18T11:06:23.646Z",
+      "source": "logged add patch",
+      "sha256": "b9d58b1c93b234427847daea5423c778fb9ccaaa86982675d662cd7d58ea26ed",
+      "bytes": 9461,
+      "sha256_after_logged_updates": "3c3cd40e7c947cd1c6bb3b4134afdc7ef512079082d76249094c07ef26f07d52"
+    },
+    "spatialforge_v10/export.py": {
+      "timestamp": "2026-11-18T11:06:23.646Z",
+      "source": "logged add patch",
+      "sha256": "c71f80b9616afdf4b25113149483d26c85ba937ad24c4eec006595afb042ec57",
+      "bytes": 3345,
+      "sha256_after_logged_updates": "0aee6be0b87c961aa6583ac57ba90de32555efa5d682a81edf0254d89c5ec2f0"
+    },
+    "tools/build_v10.py": {
+      "timestamp": "2026-11-18T11:08:27.340Z",
+      "source": "logged add patch",
+      "sha256": "11c204792e32f4bc68710d68611e2b5259c39eaf51e2630bd77beca1dd4e3475",
+      "bytes": 18089,
+      "sha256_after_logged_updates": "63b150548824efc3e68393695d299c42b857258e1d7f011e9b7a84a30b50802c"
+    },
+    "tools/verify_v10.py": {
+      "timestamp": "2026-11-18T11:11:04.418Z",
+      "source": "logged add patch",
+      "sha256": "b41d8bda152e9298b3bfdd4b321dc5acfdea62f03887c9859a1be65423245f75",
+      "bytes": 9211,
+      "sha256_after_logged_updates": "c2122c3f23583ead3982373fb12a500ff8830ae4604461cf30f7cc9f07ace43f"
+    },
+    "tools/verify_v10_policy.py": {
+      "timestamp": "2026-11-18T11:13:08.648Z",
+      "source": "logged add patch",
+      "sha256": "b5179b1f416d7bc626476a8fe59070d836fd3fd50023d264399dcda4fca6ce69",
+      "bytes": 5597,
+      "sha256_after_logged_updates": "d2b1a1f32034249568913972956ebd477dff8e274a2fdde8ea453b6b5b0c91a9"
+    },
+    "tools/verify_v10_selection_audit.py": {
+      "timestamp": "2026-11-18T14:27:16.789Z",
+      "source": "logged add patch",
+      "sha256": "5cd51d183ca79851a02e674acf2ff25cf652080357177af6788e73c0bac04e43",
+      "bytes": 2933,
+      "sha256_after_logged_updates": "5cd51d183ca79851a02e674acf2ff25cf652080357177af6788e73c0bac04e43"
+    },
+    "spatialforge_v11/storage.py": {
+      "timestamp": "2026-11-18T14:39:53.714Z",
+      "source": "logged add patch",
+      "sha256": "0eebb5ce536dee738de3227bccc19f5884f09ba5173339172c49f411b730f082",
+      "bytes": 8396,
+      "sha256_after_logged_updates": "9e19727e35ccd351fbb7982140de29cec3505bf5bf03e76ba4ebbf0dd0a38c4e"
+    },
+    "spatialforge_v11/model.py": {
+      "timestamp": "2026-11-18T14:41:03.461Z",
+      "source": "logged add patch",
+      "sha256": "7c11b4e96750d1455888f7a8fa45955c4fc88a7e5b03051c5fc735521a92c997",
+      "bytes": 9281,
+      "sha256_after_logged_updates": "dcdabd4a8866c0193fe43d13bd8ed3d0754e987cb498ce3a37ca9ee5f3f587a3"
+    },
+    "spatialforge_v11/training.py": {
+      "timestamp": "2026-11-18T14:45:07.792Z",
+      "source": "logged add patch",
+      "sha256": "ba69e32a9f9f4c2618a15dafb588f8041c8e430e1521362076bc2dfe3937439d",
+      "bytes": 10867,
+      "sha256_after_logged_updates": "9b68b13e5cfa29e0a11bdd92e62be9780285fd2451fde54d84724adc0496785a"
+    },
+    "spatialforge_v11/evaluation.py": {
+      "timestamp": "2026-11-18T14:46:51.285Z",
+      "source": "logged add patch",
+      "sha256": "6bdc4231f3097387ceccca1ff87a1db04486cee07ec62c67865894d5b4cf72f6",
+      "bytes": 9167,
+      "sha256_after_logged_updates": "6bdc4231f3097387ceccca1ff87a1db04486cee07ec62c67865894d5b4cf72f6"
+    },
+    "tools/build_v11.py": {
+      "timestamp": "2026-11-18T14:48:43.108Z",
+      "source": "logged add patch",
+      "sha256": "ef7bfcc3645a73309598e0207c1d491ae23ff78a301bb00f203b4e8bcf455e69",
+      "bytes": 16067,
+      "sha256_after_logged_updates": "7c57234cd3cca260dc6f9790a622ebb76ee25c04d9a41b49aaf0f57b1e6f8ed0"
+    },
+    "tools/verify_v11.py": {
+      "timestamp": "2026-11-18T14:54:08.506Z",
+      "source": "logged add patch",
+      "sha256": "7866d01b14dae496bf832940b9d62e955afa3c61928f893afadf408657201ff5",
+      "bytes": 10225,
+      "sha256_after_logged_updates": "d9dad0efae01ff3ced076bb4b246f1dc798ec28b8750341cc80b2b3f8c8f17e4"
+    },
+    "tools/verify_v11_export.py": {
+      "timestamp": "2026-11-18T14:58:35.226Z",
+      "source": "logged add patch",
+      "sha256": "90de83cf3bf27bc90384c9f422aa037560a81fcb3224ed9b866750e54bd505a8",
+      "bytes": 6417,
+      "sha256_after_logged_updates": "90de83cf3bf27bc90384c9f422aa037560a81fcb3224ed9b866750e54bd505a8"
+    },
+    "tools/audit_v11_cached_routes.py": {
+      "timestamp": "2026-11-24T16:42:22.118Z",
+      "source": "logged add patch",
+      "sha256": "905907a47a3332c653117905fecce40d04aff96faf60d94fefdaf10bbfa2824c",
+      "bytes": 6616,
+      "sha256_after_logged_updates": "20ae0f52d01834d5e4c29e5a03d64bf52ec85d75944e2fb5552fc45e377d8682"
+    },
+    "spatialforge_v12/fast_upgrade.py": {
+      "timestamp": "2026-11-24T16:51:36.246Z",
+      "source": "logged add patch",
+      "sha256": "c0a812d11415b114cae8a46631f56f846554be0285ef780672df4ce4416b9d8e",
+      "bytes": 14785,
+      "sha256_after_logged_updates": "5800ee83f610a2224463649fd21738d13da485b4ddee1bd63c0f5d30dda21ebe"
+    },
+    "tools/build_v12.py": {
+      "timestamp": "2026-11-24T16:53:43.287Z",
+      "source": "logged add patch",
+      "sha256": "e24d9b3ef02a3fad972a37d0e92d6b723c5d601ebca098e67380563f2b49495c",
+      "bytes": 16188,
+      "sha256_after_logged_updates": "058f4b5a2b4e584a795319bd33eeb1b967f826d224e1b399d699b52148087c4b"
+    },
+    "tools/verify_v12.py": {
+      "timestamp": "2026-11-24T16:54:59.723Z",
+      "source": "logged add patch",
+      "sha256": "b7e8d65d1a0888f02f82cc788b2d6b2832c52aca11ee8a8254a6c8299847fe9f",
+      "bytes": 5227,
+      "sha256_after_logged_updates": "b7e8d65d1a0888f02f82cc788b2d6b2832c52aca11ee8a8254a6c8299847fe9f"
+    },
+    "tools/v12_zip_only_ensemble.py": {
+      "timestamp": "2026-11-24T17:03:06.314Z",
+      "source": "logged add patch",
+      "sha256": "0dc10656233cbfa6a2f2a4f6f820cd3ca78d36765dc88d0e3f5ad8a10f42eab0",
+      "bytes": 4964,
+      "sha256_after_logged_updates": "0dc10656233cbfa6a2f2a4f6f820cd3ca78d36765dc88d0e3f5ad8a10f42eab0"
+    },
+    "spatialforge_v13/inference_rescue.py": {
+      "timestamp": "2026-11-24T17:22:18.424Z",
+      "source": "logged add patch",
+      "sha256": "83c93352d306a9f6cc59d368f782c5b7ff5275ed916fe06e73293ef1d1069c0f",
+      "bytes": 13965,
+      "sha256_after_logged_updates": "61446e9a9ad21fbfc24bd49d51e9950ff7b08a7be59f27ab95408a9b25559c1b"
+    },
+    "tools/build_v13.py": {
+      "timestamp": "2026-11-24T17:23:48.818Z",
+      "source": "logged add patch",
+      "sha256": "47764b5d8e73d1a790ed5a93079dda570c19f775bf59652bb1c2ac41d037ec45",
+      "bytes": 10306,
+      "sha256_after_logged_updates": "b2e4c5d350bf59247bcd3787d4898bcc6f1ccd91a2287fa0cffb9c5b03c652f8"
+    },
+    "tools/verify_v13.py": {
+      "timestamp": "2026-11-24T17:26:15.855Z",
+      "source": "logged add patch",
+      "sha256": "4cc26d1835ecd0858a96f21e3ff6b3d86431a4703532ca4bc4ff7580411a6f02",
+      "bytes": 7248,
+      "sha256_after_logged_updates": "b8e733a1ac8479fe73761c185108371df8ed5f2e6e0c1118369a1eec5356ed24"
+    },
+    "tools/measure_text_routes.py": {
+      "timestamp": "2026-11-25T09:27:07.279Z",
+      "source": "logged add patch",
+      "sha256": "5525f7cdec6020f146fb9ef73111dac303d3eddb7b0aed881a5e5b09eb46b6de",
+      "bytes": 7149,
+      "sha256_after_logged_updates": "5525f7cdec6020f146fb9ef73111dac303d3eddb7b0aed881a5e5b09eb46b6de"
+    },
+    "tools/measure_linear_routes.py": {
+      "timestamp": "2026-11-25T09:39:20.312Z",
+      "source": "logged add patch",
+      "sha256": "519682dab0949d87b421f2b5da25447119e4e3a49db9fe1da60454d315d31bb7",
+      "bytes": 4145,
+      "sha256_after_logged_updates": "519682dab0949d87b421f2b5da25447119e4e3a49db9fe1da60454d315d31bb7"
+    },
+    "spatialforge_v14/fresh_routes.py": {
+      "timestamp": "2026-11-25T11:00:41.128Z",
+      "source": "logged heredoc",
+      "sha256": "6e7cd73a52f837d3dd6e6b9b88138f1d15e3789b51bfdb13d4b2c955866d58e5",
+      "bytes": 11233,
+      "sha256_after_logged_updates": "6e7cd73a52f837d3dd6e6b9b88138f1d15e3789b51bfdb13d4b2c955866d58e5"
+    },
+    "tools/build_v14.py": {
+      "timestamp": "2026-11-25T11:04:33.960Z",
+      "source": "logged heredoc",
+      "sha256": "c70dc2bcedfb1f026ac4bea269ae51284649e5e98dbb6098f0f9f757dfbe5d2d",
+      "bytes": 7611,
+      "sha256_after_logged_updates": "c70dc2bcedfb1f026ac4bea269ae51284649e5e98dbb6098f0f9f757dfbe5d2d"
+    },
+    "tools/verify_v14.py": {
+      "timestamp": "2026-11-25T11:05:05.701Z",
+      "source": "logged heredoc",
+      "sha256": "50e4bce75299f776c15a2a37e92eed1cf529770b70226078c30615fcc493c030",
+      "bytes": 4011,
+      "sha256_after_logged_updates": "50e4bce75299f776c15a2a37e92eed1cf529770b70226078c30615fcc493c030"
+    },
+    "spatialforge_v14/fast_improvement.py": {
+      "timestamp": "2026-11-25T11:40:33.685Z",
+      "source": "logged heredoc",
+      "sha256": "90b4b14ac88210f4834eefb1dffed69d25c9dcb2cab61f842744d5a82dc477f2",
+      "bytes": 8512,
+      "sha256_after_logged_updates": "90b4b14ac88210f4834eefb1dffed69d25c9dcb2cab61f842744d5a82dc477f2"
+    },
+    "tools/build_v14_1.py": {
+      "timestamp": "2026-11-25T11:41:34.114Z",
+      "source": "logged heredoc",
+      "sha256": "fc7371b7d9a3f4bce7e36fb49ecd1f3e32f0916516b95592fec77c4cdcf79154",
+      "bytes": 5630,
+      "sha256_after_logged_updates": "fc7371b7d9a3f4bce7e36fb49ecd1f3e32f0916516b95592fec77c4cdcf79154"
+    },
+    "tools/verify_v14_1.py": {
+      "timestamp": "2026-11-25T11:42:07.658Z",
+      "source": "logged heredoc",
+      "sha256": "270da3fe18320d5f1e520f291cf874c13e6c5bb41b7ce83c658d12f56548db85",
+      "bytes": 3217,
+      "sha256_after_logged_updates": "270da3fe18320d5f1e520f291cf874c13e6c5bb41b7ce83c658d12f56548db85"
+    },
+    "tools/measure_domain_routes.py": {
+      "timestamp": "2026-11-25T11:56:44.765Z",
+      "source": "logged heredoc",
+      "sha256": "bfb0ebb75c464776ad6b446f0caff495d917f4d55783ef40d1a6cd6ce8d14037",
+      "bytes": 6141,
+      "sha256_after_logged_updates": "bfb0ebb75c464776ad6b446f0caff495d917f4d55783ef40d1a6cd6ce8d14037"
+    },
+    "spatialforge_v14/measured_domain.py": {
+      "timestamp": "2026-11-25T11:59:11.140Z",
+      "source": "logged heredoc",
+      "sha256": "39eb71d7f9183acc4bfe78e5d36de3d77c8f7a9027a4cd194a06fccddcac8e4a",
+      "bytes": 6567,
+      "sha256_after_logged_updates": "39eb71d7f9183acc4bfe78e5d36de3d77c8f7a9027a4cd194a06fccddcac8e4a"
+    },
+    "tools/audit_domain_routes.py": {
+      "timestamp": "2026-11-25T11:59:56.035Z",
+      "source": "logged heredoc",
+      "sha256": "b9e1fdac534349d2513282ce8680f3d51a1dc3b63862c2a3fc004aa4db0429d3",
+      "bytes": 2992,
+      "sha256_after_logged_updates": "b9e1fdac534349d2513282ce8680f3d51a1dc3b63862c2a3fc004aa4db0429d3"
+    },
+    "tools/build_measured_fast.py": {
+      "timestamp": "2026-11-25T12:00:46.975Z",
+      "source": "logged heredoc",
+      "sha256": "4b092fea4190431e3f4f854bdd09eb60ccff174712a3a520f4765aede38c4e2f",
+      "bytes": 5247,
+      "sha256_after_logged_updates": "4b092fea4190431e3f4f854bdd09eb60ccff174712a3a520f4765aede38c4e2f"
+    },
+    "tools/verify_measured_fast.py": {
+      "timestamp": "2026-11-25T12:01:28.163Z",
+      "source": "logged heredoc",
+      "sha256": "ab08874145c40678a21a297d57116877ad1f6144dd247382cbeb6810fb06e06c",
+      "bytes": 2591,
+      "sha256_after_logged_updates": "ab08874145c40678a21a297d57116877ad1f6144dd247382cbeb6810fb06e06c"
+    },
+    "tools/generate_measured_submission.py": {
+      "timestamp": "2026-11-25T12:02:54.403Z",
+      "source": "logged heredoc",
+      "sha256": "518cc48dd6df6f209d2939a446dd98669623f51095a100a4776525ebca449053",
+      "bytes": 1020,
+      "sha256_after_logged_updates": "518cc48dd6df6f209d2939a446dd98669623f51095a100a4776525ebca449053"
+    },
+    "tools/reproduce_measured_fast.py": {
+      "timestamp": "2026-11-25T12:04:24.949Z",
+      "source": "logged heredoc",
+      "sha256": "972bc32c0806f28cd0cf59dcefba201c5fbbbaaa5b56c55f8433b2ae3e985c00",
+      "bytes": 936,
+      "sha256_after_logged_updates": "972bc32c0806f28cd0cf59dcefba201c5fbbbaaa5b56c55f8433b2ae3e985c00"
+    },
+    "spatialforge_v14/calibration_v2.py": {
+      "timestamp": "2026-11-25T12:25:19.548Z",
+      "source": "logged heredoc",
+      "sha256": "d0a08faf81339a1b3274afe7ff93162aee9aead5c3dc47e972c5da82d296bccf",
+      "bytes": 1886,
+      "sha256_after_logged_updates": "d0a08faf81339a1b3274afe7ff93162aee9aead5c3dc47e972c5da82d296bccf"
+    },
+    "tools/measure_calibration_v2.py": {
+      "timestamp": "2026-11-25T12:25:19.548Z",
+      "source": "logged heredoc",
+      "sha256": "820c3588f6e53a20dc0643ba7fbf193c45f14b0f581c6de9bbd8857b72450e0f",
+      "bytes": 4681,
+      "sha256_after_logged_updates": "820c3588f6e53a20dc0643ba7fbf193c45f14b0f581c6de9bbd8857b72450e0f"
+    },
+    "tools/export_calibration_v2.py": {
+      "timestamp": "2026-11-25T12:26:28.935Z",
+      "source": "logged heredoc",
+      "sha256": "f5102c26e4c9c9041b8c4c07205b2eaf6016e8245f4c5e7e07790981ede97398",
+      "bytes": 1986,
+      "sha256_after_logged_updates": "f5102c26e4c9c9041b8c4c07205b2eaf6016e8245f4c5e7e07790981ede97398"
+    },
+    "tools/build_measured_fast_v2.py": {
+      "timestamp": "2026-11-25T12:27:25.367Z",
+      "source": "logged heredoc",
+      "sha256": "389d3751aba0c0b9a440eb31d001f0eb06108008c2c7a749feb61c9688c9e331",
+      "bytes": 3376,
+      "sha256_after_logged_updates": "389d3751aba0c0b9a440eb31d001f0eb06108008c2c7a749feb61c9688c9e331"
+    },
+    "tools/verify_calibration_v2.py": {
+      "timestamp": "2026-11-25T12:29:15.281Z",
+      "source": "logged heredoc",
+      "sha256": "b8d061f803885e2f103dfde434181995e629643dd6113c7a0580f91472a9cec8",
+      "bytes": 2798,
+      "sha256_after_logged_updates": "b8d061f803885e2f103dfde434181995e629643dd6113c7a0580f91472a9cec8"
+    },
+    "tools/probe_source_component_correction.py": {
+      "timestamp": "2026-11-26T18:16:34.326Z",
+      "source": "logged add patch",
+      "sha256": "eea36fa92c37aaa9332b741ebff8edb7d94661024c5e2c5daa2c0456bf0b31d1",
+      "bytes": 3414,
+      "sha256_after_logged_updates": "eea36fa92c37aaa9332b741ebff8edb7d94661024c5e2c5daa2c0456bf0b31d1"
+    },
+    "tools/probe_source_motion_policy.py": {
+      "timestamp": "2026-11-26T18:18:37.910Z",
+      "source": "logged add patch",
+      "sha256": "2f216a79bfbe08e23db5baa0026d77a46e2e454a1bfb035b4a014294526dd9ef",
+      "bytes": 2622,
+      "sha256_after_logged_updates": "2f216a79bfbe08e23db5baa0026d77a46e2e454a1bfb035b4a014294526dd9ef"
+    },
+    "spatialforge_v18/model.py": {
+      "timestamp": "2026-11-26T18:25:59.892Z",
+      "source": "logged add patch",
+      "sha256": "4cc0d4f66bae4dfbdc8c92f5e498e78a5d4cf0e101fcc1695931b3f6bfdb8b4c",
+      "bytes": 6084,
+      "sha256_after_logged_updates": "36c492d0be94b8a69b73702c04d78fe89cfad2743fb5fd2b8155e90c18c9bac5"
+    },
+    "spatialforge_v18/data.py": {
+      "timestamp": "2026-11-26T18:26:43.575Z",
+      "source": "logged add patch",
+      "sha256": "82de73067519ae6aa0e49e169aae9b56266def5ea76d6135943d855c1613d685",
+      "bytes": 5136,
+      "sha256_after_logged_updates": "82de73067519ae6aa0e49e169aae9b56266def5ea76d6135943d855c1613d685"
+    },
+    "spatialforge_v18/run.py": {
+      "timestamp": "2026-11-26T18:30:25.706Z",
+      "source": "logged add patch",
+      "sha256": "5d1d33fc8fb6b919972b661610723a0562f89306ec1ceff464721faa9e8874ac",
+      "bytes": 16001,
+      "sha256_after_logged_updates": "fa75c192ec5d67d41c261aba1746306f3683814dd341b62d54f5c2256dd56f9f"
+    },
+    "tools/build_v18_notebook.py": {
+      "timestamp": "2026-11-26T18:32:27.139Z",
+      "source": "logged add patch",
+      "sha256": "cc3dcaf71cef998e2e8dfb4f7a35e056ebe7c70e76ffe61acc68c45bc0d45709",
+      "bytes": 10790,
+      "sha256_after_logged_updates": "cc3dcaf71cef998e2e8dfb4f7a35e056ebe7c70e76ffe61acc68c45bc0d45709"
+    },
+    "tools/verify_v18.py": {
+      "timestamp": "2026-11-26T18:33:12.161Z",
+      "source": "logged add patch",
+      "sha256": "ecd23cd7cf28b3fba2c4ab8f0666b4bd21fe485bee700b747f572974ce403509",
+      "bytes": 5010,
+      "sha256_after_logged_updates": "862922252f951d1b40df7632c4229904161cd1580d4da88fa501c5fa4d4a8bee"
+    },
+    "tools/measure_v18_action_vocabulary.py": {
+      "timestamp": "2026-11-26T18:34:48.796Z",
+      "source": "logged add patch",
+      "sha256": "ca6e3e26615e2d51bd4020b92921e10f145d73ed27c72e3537aec36f44bbf37a",
+      "bytes": 2243,
+      "sha256_after_logged_updates": "ca6e3e26615e2d51bd4020b92921e10f145d73ed27c72e3537aec36f44bbf37a"
+    },
+    "tools/probe_v15_vehicle_fidelity.py": {
+      "timestamp": "2026-11-27T10:55:09.202Z",
+      "source": "logged add patch",
+      "sha256": "bf315c4427bafdc4e270edf799a71444cdbffee676627bc9ad8bfacaa180bf4d",
+      "bytes": 8057,
+      "sha256_after_logged_updates": "de6cf06854ab36d5db105993c53a57f0f41d234940deb7b8943d7163d5f92c6c"
+    },
+    "tools/probe_v15_vehicle_expected_utility.py": {
+      "timestamp": "2026-11-27T10:59:49.085Z",
+      "source": "logged add patch",
+      "sha256": "90108a82576d40217671f3cc8cdc8fec5297e694989b363e0c2021af5dd58f7e",
+      "bytes": 6066,
+      "sha256_after_logged_updates": "90108a82576d40217671f3cc8cdc8fec5297e694989b363e0c2021af5dd58f7e"
+    },
+    "tools/probe_stopping_distribution.py": {
+      "timestamp": "2026-11-27T11:05:22.621Z",
+      "source": "logged add patch",
+      "sha256": "6fc6c2f1092d2387c2cee9b0385c59c7c6badcff1ef14a9a0f05a279b93223cd",
+      "bytes": 7524,
+      "sha256_after_logged_updates": "b96c830378bb4ed52bb2a4b659f3301a69d20e789bf9184d61c3559d8e38ecd9"
+    },
+    "tools/probe_shape_distribution.py": {
+      "timestamp": "2026-11-27T11:08:39.318Z",
+      "source": "logged add patch",
+      "sha256": "ae290a61c810c5146a7f1979d3ec5977398f8b619f7a081e1d122c826e03948f",
+      "bytes": 6634,
+      "sha256_after_logged_updates": "1b82ddf0ed69e716ca0cd977d1247f37e7a11d29d22356be547a859b5af6620d"
+    },
+    "tools/probe_complete_route_dictionary.py": {
+      "timestamp": "2026-11-27T11:10:23.981Z",
+      "source": "logged add patch",
+      "sha256": "eaa8137f482daaf5ec105369c7385df27954840d08153410ac72199621e0b450",
+      "bytes": 5737,
+      "sha256_after_logged_updates": "eaa8137f482daaf5ec105369c7385df27954840d08153410ac72199621e0b450"
+    },
+    "tools/prepare_mobileclip_navigation.py": {
+      "timestamp": "2026-11-27T11:14:39.975Z",
+      "source": "logged add patch",
+      "sha256": "56b4237f5311f381f98397f4e9a57de584c76d69c9b7359755357504fe09f330",
+      "bytes": 5283,
+      "sha256_after_logged_updates": "46283f86ef62572bb31149246c97f67ed4b206314cbdda81ba5118a7d8d40fce"
+    },
+    "tools/probe_mobileclip_route_modes.py": {
+      "timestamp": "2026-11-27T11:16:17.157Z",
+      "source": "logged add patch",
+      "sha256": "1482aca46e3bbf319b19b674089f6ff98bc72270f919d2837d49a35a181c5cc9",
+      "bytes": 7982,
+      "sha256_after_logged_updates": "f7adb6fc4519af1632ed6ed4f4bb175f84a7b09bf4c6ca04920725691830d15d"
+    },
+    "tools/download_mobileclip_checkpoint.py": {
+      "timestamp": "2026-11-27T11:18:38.966Z",
+      "source": "logged add patch",
+      "sha256": "4f0ef3497572b57fa2489c85ad05694fabf8c455594f694ab201aa075556c8ae",
+      "bytes": 2605,
+      "sha256_after_logged_updates": "1b81403a925b067612afb85ffd5be0623a9049461b764e4017c91282c7f84a81"
+    },
+    "tools/prepare_mobileclip_tokens.py": {
+      "timestamp": "2026-11-27T11:32:55.508Z",
+      "source": "logged add patch",
+      "sha256": "cd05744caaad6f8d3822d9522046669023561d78ae7dddf4b627c53918eef891",
+      "bytes": 2624,
+      "sha256_after_logged_updates": "89ac0e519236bd5782a0bd9549b73195c474cb07db85f3d26cc08c20455b5691"
+    },
+    "tools/probe_mobileclip_word_grounding.py": {
+      "timestamp": "2026-11-27T11:34:37.053Z",
+      "source": "logged add patch",
+      "sha256": "c70452cb3016136b83b50c1d94fdd39b6c1d1a110a13d4037394f4a7ec304b2c",
+      "bytes": 7810,
+      "sha256_after_logged_updates": "c9382d7fc1f3065a4eb3f6154bafed12da9284b846a1be2097d215c391f18b2c"
+    },
+    "tools/run_full_context_grounding.py": {
+      "timestamp": "2026-11-27T11:39:21.990Z",
+      "source": "logged add patch",
+      "sha256": "5193701bd529f7110ee2a5e83269cf3dedaabe25346912c5ca0f9244e61fa4bc",
+      "bytes": 524,
+      "sha256_after_logged_updates": "5193701bd529f7110ee2a5e83269cf3dedaabe25346912c5ca0f9244e61fa4bc"
+    },
+    "tools/prepare_mobileclip_dense.py": {
+      "timestamp": "2026-11-27T11:43:38.464Z",
+      "source": "logged add patch",
+      "sha256": "7198e33ab7abb00a325be85160bc08c80da6fe4e581b57c5e24ea448a253cdd6",
+      "bytes": 4258,
+      "sha256_after_logged_updates": "7198e33ab7abb00a325be85160bc08c80da6fe4e581b57c5e24ea448a253cdd6"
+    },
+    "tools/export_context_grounding.py": {
+      "timestamp": "2026-11-27T11:45:42.764Z",
+      "source": "logged add patch",
+      "sha256": "b7344ac13e501b16dc722035642ef1e5757f20f246b66e5f54a7df3775ddaae9",
+      "bytes": 7789,
+      "sha256_after_logged_updates": "8727c19a9d9a0abb2bd32e9e7b3b00890b428df94f6abd9cf5375f8def2d9949"
+    },
+    "tools/probe_notebook_metric_decision.py": {
+      "timestamp": "2026-11-27T11:59:23.975Z",
+      "source": "logged add patch",
+      "sha256": "56e8de71b53e53144f6430dec398f07ec490d4782855cb5060cbfdbd3026de75",
+      "bytes": 4784,
+      "sha256_after_logged_updates": "56e8de71b53e53144f6430dec398f07ec490d4782855cb5060cbfdbd3026de75"
+    },
+    "tools/prepare_anchored_grounding.py": {
+      "timestamp": "2026-11-27T12:03:01.465Z",
+      "source": "logged add patch",
+      "sha256": "e24b55915bb9eb8ea110975fa72776e327fd3b0d7185ee3851241f6cdc9f2d6a",
+      "bytes": 4013,
+      "sha256_after_logged_updates": "e24b55915bb9eb8ea110975fa72776e327fd3b0d7185ee3851241f6cdc9f2d6a"
+    },
+    "tools/probe_anchored_grounding.py": {
+      "timestamp": "2026-11-27T12:04:50.666Z",
+      "source": "logged add patch",
+      "sha256": "e0a1077364eafc3d3af1ec096a2979e96997ce56b7f23a3344e4abbdf38233b8",
+      "bytes": 12175,
+      "sha256_after_logged_updates": "e0a1077364eafc3d3af1ec096a2979e96997ce56b7f23a3344e4abbdf38233b8"
+    },
+    "tools/measure_anchored_components.py": {
+      "timestamp": "2026-11-27T12:08:18.357Z",
+      "source": "logged add patch",
+      "sha256": "559da9084b7868cda2eca06900203a8890c1ac82ee9e826f32e44588c34b1dd0",
+      "bytes": 2570,
+      "sha256_after_logged_updates": "559da9084b7868cda2eca06900203a8890c1ac82ee9e826f32e44588c34b1dd0"
+    },
+    "tools/probe_training_route_energy.py": {
+      "timestamp": "2026-11-27T12:11:38.902Z",
+      "source": "logged add patch",
+      "sha256": "f0d1c861966cd41a36172b5933399d305d73ded6e7728abb9d802271bc75f7d7",
+      "bytes": 13056,
+      "sha256_after_logged_updates": "ccafa8a65575a68c2754cd2c433282051277c0a4666875b2dd75bb86f414e0ea"
+    },
+    "tools/measure_training_refinement_stack.py": {
+      "timestamp": "2026-11-27T12:17:59.715Z",
+      "source": "logged add patch",
+      "sha256": "7eb8aa9d8c07df4a93064c078645aafbf3112db3cf40b206ac1ad4754241c8c9",
+      "bytes": 3894,
+      "sha256_after_logged_updates": "098a57e5cb557c7526d9136b0688a4842a205477fb499701c795b65ec1096cdb"
+    },
+    "tools/probe_spatial_route_energy.py": {
+      "timestamp": "2026-11-27T12:20:34.869Z",
+      "source": "logged add patch",
+      "sha256": "02b2a955ffc4f2f2844c52d2dc668bd6eb76888ee883edaa1a7f2bd07562f7c4",
+      "bytes": 9745,
+      "sha256_after_logged_updates": "f2d5768d4a09e428c08c98527a31361f6837310da2ff0b42063efef2348915d8"
+    },
+    "tools/prepare_visual_navigation_adaptation.py": {
+      "timestamp": "2026-11-27T12:26:05.151Z",
+      "source": "logged add patch",
+      "sha256": "f0ca152df6b7ffcb6e436444d7ab707189a178e30402c424225a6ed494fde325",
+      "bytes": 4809,
+      "sha256_after_logged_updates": "2a1e54d648fe8e01f6f2cc19793ea5c8af06e638a65f9252aa2bbe2f450a806f"
+    },
+    "tools/probe_joint_visual_route_energy.py": {
+      "timestamp": "2026-11-27T12:30:17.126Z",
+      "source": "logged add patch",
+      "sha256": "4ef147ce94a181a96c92fb1c44dd2954c6432fc4693eef57f15b2b7ad188b8a7",
+      "bytes": 10609,
+      "sha256_after_logged_updates": "c9131ad7c898fa6ce0119a6be7ada547ab35805f05887ea0021da7f7aeaebe04"
+    },
+    "tools/audit_route_utility_labels.py": {
+      "timestamp": "2026-11-27T12:40:35.421Z",
+      "source": "logged add patch",
+      "sha256": "828cf3c6e74ce5ab58301cb1db1a63d9f3f7b7959578eaebf777f79897d7397f",
+      "bytes": 2270,
+      "sha256_after_logged_updates": "828cf3c6e74ce5ab58301cb1db1a63d9f3f7b7959578eaebf777f79897d7397f"
+    },
+    "tools/cache_vehicle_initial_images.py": {
+      "timestamp": "2026-11-27T12:44:15.402Z",
+      "source": "logged add patch",
+      "sha256": "6452559b67338330cb87b0bce188c3d59e9b31f133d224fa5a8189063dd253f9",
+      "bytes": 3294,
+      "sha256_after_logged_updates": "3a0f4da571a145ea1e297048d9b5827b1c90292276bc0bb0f7e90579381d96c0"
+    },
+    "tools/cache_vehicle_initial_ranges.py": {
+      "timestamp": "2026-11-27T13:00:24.659Z",
+      "source": "logged add patch",
+      "sha256": "6f87f2c97efebb3d4705375f2792ba53cddf33fa508154f5eb6c588b7f1a6143",
+      "bytes": 8396,
+      "sha256_after_logged_updates": "b420b3518aa09a961555de867ce24a287388f017771d39dd37d61e57c7adf912"
+    },
+    "tools/prepare_vehicle_visual_features.py": {
+      "timestamp": "2026-11-27T13:07:05.403Z",
+      "source": "logged add patch",
+      "sha256": "62e2f96f8ad2328d224b9ac2e1430e47891687757d662eda51084d412ac62e50",
+      "bytes": 3775,
+      "sha256_after_logged_updates": "62e2f96f8ad2328d224b9ac2e1430e47891687757d662eda51084d412ac62e50"
+    },
+    "tools/probe_vehicle_visual_kernel.py": {
+      "timestamp": "2026-11-27T13:14:09.012Z",
+      "source": "logged add patch",
+      "sha256": "b7e330afa8e53018aa7dbb8298206d4f3ec71b6bbc0f18a189ce5410ff1fbece",
+      "bytes": 9097,
+      "sha256_after_logged_updates": "81335358361e0b231a10bb2544879715ae5a8b63ac76cb5e293c066c3368e76a"
+    },
+    "tools/fetch_nomad_checkpoint.py": {
+      "timestamp": "2026-11-27T13:25:57.584Z",
+      "source": "logged add patch",
+      "sha256": "4d25f8c1765dbbad9ba2e8a1681a5c99526385cefd43c4df50e9fc734dfcc43c",
+      "bytes": 1643,
+      "sha256_after_logged_updates": "4d25f8c1765dbbad9ba2e8a1681a5c99526385cefd43c4df50e9fc734dfcc43c"
+    },
+    "tools/nomad_initial_encoder.py": {
+      "timestamp": "2026-11-27T13:29:06.135Z",
+      "source": "logged add patch",
+      "sha256": "0eaefc17bdf1c1a929878a07bf4d7ea52fcf73d9ffd9af73a2373bbc6b311344",
+      "bytes": 2875,
+      "sha256_after_logged_updates": "0eaefc17bdf1c1a929878a07bf4d7ea52fcf73d9ffd9af73a2373bbc6b311344"
+    },
+    "tools/prepare_nomad_initial_features.py": {
+      "timestamp": "2026-11-27T13:29:06.135Z",
+      "source": "logged add patch",
+      "sha256": "50e53a88de95f26a9e917a707e64a61063532c90e4e73a4c648dd83a77f99f3e",
+      "bytes": 3140,
+      "sha256_after_logged_updates": "50e53a88de95f26a9e917a707e64a61063532c90e4e73a4c648dd83a77f99f3e"
+    },
+    "tools/prepare_navigation_text.py": {
+      "timestamp": "2026-11-27T13:40:37.776Z",
+      "source": "logged add patch",
+      "sha256": "7a249e01564235f794e3023ac3056414288b9496578d37f8f622fa3df1fc9246",
+      "bytes": 3709,
+      "sha256_after_logged_updates": "7a249e01564235f794e3023ac3056414288b9496578d37f8f622fa3df1fc9246"
+    },
+    "tools/fetch_worldnav_test_inputs.py": {
+      "timestamp": "2026-11-27T13:44:26.527Z",
+      "source": "logged add patch",
+      "sha256": "4d25772d9f7ae01c40a7085008c1b56bcc9f8a83a2b0f4a87a09b2b5f547fbdc",
+      "bytes": 775,
+      "sha256_after_logged_updates": "4d25772d9f7ae01c40a7085008c1b56bcc9f8a83a2b0f4a87a09b2b5f547fbdc"
+    },
+    "tools/prepare_navigation_route_utilities.py": {
+      "timestamp": "2026-11-27T13:47:34.938Z",
+      "source": "logged add patch",
+      "sha256": "a373f2548442c99d04e0dcdb838d989cdf2e2b047e5b821e72245d85413bf45d",
+      "bytes": 5945,
+      "sha256_after_logged_updates": "24f0f70a4860f6d8bf68a7d9cf1f84661e54a6444269412027c290dabd79fb71"
+    },
+    "tools/export_navigation_grounded_vehicle.py": {
+      "timestamp": "2026-11-27T13:52:53.347Z",
+      "source": "logged add patch",
+      "sha256": "e5a1aa10bb89d990225bcad003e3ca6a03c7313ca432ec90c522eeebb58ccd4f",
+      "bytes": 7622,
+      "sha256_after_logged_updates": "f44dae5dc074c09dc162c62a81c6620375b36dddb0b25d51baf1b96860a8aefb"
+    },
+    "tools/probe_navigation_pretrained_routes.py": {
+      "timestamp": "2026-11-27T13:53:47.302Z",
+      "source": "logged add patch",
+      "sha256": "d6227b17960180fc3ae5dd3bf937069466ac2fa9f520226a9bd014412585044b",
+      "bytes": 6453,
+      "sha256_after_logged_updates": "7a2c3bd84a0436d661119030eccb7afda25021d34f068fb258edcdecac7ea0bc"
+    },
+    "tools/verify_navigation_vehicle_export.py": {
+      "timestamp": "2026-11-27T13:55:35.303Z",
+      "source": "logged add patch",
+      "sha256": "97ad8bb282d88682a2f3aaafae12856362765ab1c1ec4fc55d2c7d81130bd1f8",
+      "bytes": 3722,
+      "sha256_after_logged_updates": "7cecb7722bb51e9c59ff8464bd9d0acdeee4c31c55fe4189f3e43594c93c5310"
+    },
+    "tools/navigation_image_inputs.py": {
+      "timestamp": "2026-11-27T14:01:11.511Z",
+      "source": "logged add patch",
+      "sha256": "d53876815d2ffa2faacf839e297baee0d4d432f7ed84f5fd0b426838e2261f9b",
+      "bytes": 831,
+      "sha256_after_logged_updates": "d53876815d2ffa2faacf839e297baee0d4d432f7ed84f5fd0b426838e2261f9b"
+    },
+    "tools/fetch_lelan_checkpoint.py": {
+      "timestamp": "2026-11-27T14:14:28.501Z",
+      "source": "logged add patch",
+      "sha256": "aff9ba9e5b3d1f52fa8fb14e06c7cf11d82d153512b01e5b20a566de9f6dbc13",
+      "bytes": 1336,
+      "sha256_after_logged_updates": "194cc07f2d9ede7291ed832f1c76b9dc9abc0095a3e1b02adef670aa2eebecba"
+    },
+    "tools/probe_metric_route_kernel.py": {
+      "timestamp": "2026-11-27T14:16:39.750Z",
+      "source": "logged add patch",
+      "sha256": "f01c8bd064f20068930f35ec9c05c59cff60f2e2d1b2e084a20b5484ae5fa3f3",
+      "bytes": 7183,
+      "sha256_after_logged_updates": "cae103af07e454ea7923275e7d4e1ffdfec7e68aac6e422edadc058dd0ae6005"
+    },
+    "tools/fetch_omnivla_edge.py": {
+      "timestamp": "2026-11-27T14:20:07.881Z",
+      "source": "logged add patch",
+      "sha256": "780cb6ff29a23f0565519cabe0a27f602c70ab7b2e67223e0b2a8e677a33d0de",
+      "bytes": 1221,
+      "sha256_after_logged_updates": "780cb6ff29a23f0565519cabe0a27f602c70ab7b2e67223e0b2a8e677a33d0de"
+    },
+    "tools/probe_vehicle_heading_consistency.py": {
+      "timestamp": "2026-11-27T14:22:15.246Z",
+      "source": "logged add patch",
+      "sha256": "d5d52bb6313e4ab68ad5e3bd3ddacb0675ef31d679ea98f55428263368c317a6",
+      "bytes": 3074,
+      "sha256_after_logged_updates": "d5d52bb6313e4ab68ad5e3bd3ddacb0675ef31d679ea98f55428263368c317a6"
+    },
+    "tools/omnivla_navigation_encoder.py": {
+      "timestamp": "2026-11-27T14:22:15.246Z",
+      "source": "logged add patch",
+      "sha256": "717d356502414206fc33ded8aba943b52f59e0b49bd6fa296b6799f954be047f",
+      "bytes": 4232,
+      "sha256_after_logged_updates": "40d7ade0646208401982eae2363107d73b43dbee1bc9b93d837cff40589eb67f"
+    },
+    "tools/prepare_omnivla_grounding.py": {
+      "timestamp": "2026-11-27T14:24:44.247Z",
+      "source": "logged add patch",
+      "sha256": "0ba406fb672538645423008f206cd1f7d71750b620a0d362b288719f73f5de2f",
+      "bytes": 5006,
+      "sha256_after_logged_updates": "44646f6c7205146f5cf2d19fc51bec088f0dc47d6f3b1ad8cda6c450413bec93"
+    },
+    "tools/verify_current_worldnav_scoring.py": {
+      "timestamp": "2026-11-27T14:25:25.513Z",
+      "source": "logged add patch",
+      "sha256": "d75266fe257b41ad9f3e17e26b117738f4176343d5580e3c21d38b6f168ae44b",
+      "bytes": 1545,
+      "sha256_after_logged_updates": "d75266fe257b41ad9f3e17e26b117738f4176343d5580e3c21d38b6f168ae44b"
+    },
+    "tools/probe_walking_canvas_repair.py": {
+      "timestamp": "2026-11-27T14:33:19.875Z",
+      "source": "logged add patch",
+      "sha256": "9b568752ea883cede7dd22d7cbc61ac00f90d160950c48414aaf37a0b636eec4",
+      "bytes": 6181,
+      "sha256_after_logged_updates": "9b568752ea883cede7dd22d7cbc61ac00f90d160950c48414aaf37a0b636eec4"
+    },
+    "tools/paired_route_utility.py": {
+      "timestamp": "2026-11-27T14:37:44.898Z",
+      "source": "logged add patch",
+      "sha256": "83ad15d2c38e9dfb696ae8c21b3bbe3e983d6627c6066b77c6e42c5047711bc4",
+      "bytes": 3301,
+      "sha256_after_logged_updates": "95b6181afe819c1f33c6157ce1d8f32c5b10a1b37e501341d741c1e912576e2d"
+    },
+    "tools/probe_complete_route_flow.py": {
+      "timestamp": "2026-11-27T14:39:50.816Z",
+      "source": "logged add patch",
+      "sha256": "da5bc292bfaced2361b46f66364939431f6de323b610352fad3554a25581af48",
+      "bytes": 8492,
+      "sha256_after_logged_updates": "cab964dc7b90fdd8debfd00c41507e03705463e759ea8dfa3bd72f1b5892a4b9"
+    },
+    "tools/probe_vehicle_language_grounding.py": {
+      "timestamp": "2026-11-27T14:47:17.210Z",
+      "source": "logged add patch",
+      "sha256": "128662547ee5c7fc96895e9db5cbb526b2450c93be4d31085b70df514cde360d",
+      "bytes": 5810,
+      "sha256_after_logged_updates": "128662547ee5c7fc96895e9db5cbb526b2450c93be4d31085b70df514cde360d"
+    },
+    "tools/probe_grounded_stopping_signal.py": {
+      "timestamp": "2026-11-27T14:49:27.790Z",
+      "source": "logged add patch",
+      "sha256": "eff75abd0103133db83a2f86891311f5873af5b0f2daa3f47f8cfedfb85320b0",
+      "bytes": 5036,
+      "sha256_after_logged_updates": "eff75abd0103133db83a2f86891311f5873af5b0f2daa3f47f8cfedfb85320b0"
+    },
+    "tools/probe_metric_stopping_posterior.py": {
+      "timestamp": "2026-11-27T14:58:28.517Z",
+      "source": "logged add patch",
+      "sha256": "cbad2ac10515c45480df94eac4d8ce2217a33d1f3202e31675688a10c7bfba06",
+      "bytes": 6170,
+      "sha256_after_logged_updates": "cbad2ac10515c45480df94eac4d8ce2217a33d1f3202e31675688a10c7bfba06"
+    },
+    "tools/probe_metric_utility_manifold.py": {
+      "timestamp": "2026-11-27T15:05:07.561Z",
+      "source": "logged add patch",
+      "sha256": "50b37bb67db76d8daa92b90f2c9defc829ee2dda6c871904696777a4c2b94cf7",
+      "bytes": 5212,
+      "sha256_after_logged_updates": "50b37bb67db76d8daa92b90f2c9defc829ee2dda6c871904696777a4c2b94cf7"
+    },
+    "tools/probe_visual_atlas.py": {
+      "timestamp": "2026-11-27T15:12:26.333Z",
+      "source": "logged add patch",
+      "sha256": "01557e7bcc074edce8a5c8346c1405ede0d7b1d4cf7db3b69d8bb817ab6b07b9",
+      "bytes": 6033,
+      "sha256_after_logged_updates": "01557e7bcc074edce8a5c8346c1405ede0d7b1d4cf7db3b69d8bb817ab6b07b9"
+    },
+    "tools/prepare_test_navigation_inputs.py": {
+      "timestamp": "2026-11-27T15:14:42.941Z",
+      "source": "logged add patch",
+      "sha256": "e72742454702fac646287a9117abc72986acd8cdecae49147e32b92b8662c7b7",
+      "bytes": 4795,
+      "sha256_after_logged_updates": "e72742454702fac646287a9117abc72986acd8cdecae49147e32b92b8662c7b7"
+    },
+    "tools/measure_v19_paired.py": {
+      "timestamp": "2026-11-27T18:18:51.699Z",
+      "source": "logged add patch",
+      "sha256": "0a1145a17b855d730c65e496b6dabbce14565d6502c4ad1d79433ecb2152fd9e",
+      "bytes": 3765,
+      "sha256_after_logged_updates": "3a0f6fe38799dcd6fe6354e96ec951610bad9fd0be34dc57ab20bde73a9c28e6"
+    },
+    "tools/export_v19_verified.py": {
+      "timestamp": "2026-11-27T18:19:51.363Z",
+      "source": "logged add patch",
+      "sha256": "34b8c4b47dd887de396d0391b8ce33312ebd266084d1486225847ff8b642546b",
+      "bytes": 8195,
+      "sha256_after_logged_updates": "c3cd0a84691221e000f2510c918220aa750d781194fecab0e6a99ce1719e65df"
+    },
+    "tools/train_v20_wide_routes.py": {
+      "timestamp": "2026-11-27T18:23:30.340Z",
+      "source": "logged add patch",
+      "sha256": "85d674534738661974d18b42a5ba76ff1f96550e1ef70d7b02a02e984375d24d",
+      "bytes": 5348,
+      "sha256_after_logged_updates": "85d674534738661974d18b42a5ba76ff1f96550e1ef70d7b02a02e984375d24d"
+    },
+    "tools/measure_v20_routes.py": {
+      "timestamp": "2026-11-27T18:25:17.474Z",
+      "source": "logged add patch",
+      "sha256": "c244bb2b6fe1b4ff74ff836b9ef12282894cbd62a13bcb25c5341101d078a79a",
+      "bytes": 3979,
+      "sha256_after_logged_updates": "c244bb2b6fe1b4ff74ff836b9ef12282894cbd62a13bcb25c5341101d078a79a"
+    },
+    "tools/probe_v20_localized_routes.py": {
+      "timestamp": "2026-11-27T18:26:10.398Z",
+      "source": "logged add patch",
+      "sha256": "e2e05b8fe823a2fc844ff9126ebc278ad68feb7ceded92c06f45eea82c5100cb",
+      "bytes": 5425,
+      "sha256_after_logged_updates": "e2e05b8fe823a2fc844ff9126ebc278ad68feb7ceded92c06f45eea82c5100cb"
+    },
+    "tools/probe_v20_domain_utility.py": {
+      "timestamp": "2026-11-27T18:28:07.318Z",
+      "source": "logged add patch",
+      "sha256": "de7a7dd8e9be91bdb86fe547c0eb0cdb7ddb5c2a062024ccb0a5d05f14052f18",
+      "bytes": 7363,
+      "sha256_after_logged_updates": "b71c570e3f6207091fa98420591c0740302b78c3708033185cbd47bfee9c6eb2"
+    },
+    "tools/probe_v20_vehicle_rbf.py": {
+      "timestamp": "2026-11-27T18:32:49.364Z",
+      "source": "logged add patch",
+      "sha256": "6a68bc93d3f2a6d108ff8c90c7125c26f50bcd3f438cdc42c539cea8c55dbcd7",
+      "bytes": 5199,
+      "sha256_after_logged_updates": "30f9fd92f4fd381dc164e71f3a2afe9c43ecfd1c812a41a6eebd2a3480629628"
+    },
+    "tools/export_v20_vehicle_candidate.py": {
+      "timestamp": "2026-11-27T18:36:44.356Z",
+      "source": "logged add patch",
+      "sha256": "5e2fc7decfaf7854a5eeadc0f84b7fc0aa6bc2bde9107991a6b3678b2578a4f6",
+      "bytes": 5498,
+      "sha256_after_logged_updates": "5e2fc7decfaf7854a5eeadc0f84b7fc0aa6bc2bde9107991a6b3678b2578a4f6"
+    },
+    "tools/probe_v21_grounded_energy.py": {
+      "timestamp": "2026-11-27T18:38:48.707Z",
+      "source": "logged add patch",
+      "sha256": "da196ead8fdd0d62f986eecc21165cc627cc373646697c62a39e7b18749d909f",
+      "bytes": 7001,
+      "sha256_after_logged_updates": "da196ead8fdd0d62f986eecc21165cc627cc373646697c62a39e7b18749d909f"
+    },
+    "tools/export_v21_grounded_energy.py": {
+      "timestamp": "2026-11-27T18:41:26.289Z",
+      "source": "logged add patch",
+      "sha256": "d7902d94431ea36cf8d2e8c8a1a9f65c0efcefd7fb8627fabe6e313628be9b49",
+      "bytes": 6210,
+      "sha256_after_logged_updates": "d7902d94431ea36cf8d2e8c8a1a9f65c0efcefd7fb8627fabe6e313628be9b49"
+    },
+    "tools/probe_v21_matched_pool.py": {
+      "timestamp": "2026-11-27T18:42:14.039Z",
+      "source": "logged add patch",
+      "sha256": "024ca1dbf7c4374a0225723746144ae609e78d5419403fe38589d28da822b1bc",
+      "bytes": 3760,
+      "sha256_after_logged_updates": "2e2e19f03e15d71605afeab8f0597c5ede1830b381655e2db160634e5f0bf7df"
+    },
+    "tools/audit_v22_place_grounding.py": {
+      "timestamp": "2026-11-27T18:47:26.759Z",
+      "source": "logged add patch",
+      "sha256": "2ba01a1f24b4bae0712f2947354064c401ef46c238285d3cd04a4990df901e44",
+      "bytes": 5420,
+      "sha256_after_logged_updates": "2ba01a1f24b4bae0712f2947354064c401ef46c238285d3cd04a4990df901e44"
+    },
+    "tools/pilot_v22_visual_finetune.py": {
+      "timestamp": "2026-11-27T18:53:08.906Z",
+      "source": "logged add patch",
+      "sha256": "13b2fb190874458eb2a9a2efaefec403a784ee9991d8464ad8abd70d42692b88",
+      "bytes": 10451,
+      "sha256_after_logged_updates": "13b2fb190874458eb2a9a2efaefec403a784ee9991d8464ad8abd70d42692b88"
+    },
+    "tools/audit_v22_candidate_ceiling.py": {
+      "timestamp": "2026-11-27T18:54:52.599Z",
+      "source": "logged add patch",
+      "sha256": "8db2c9f7a34517725731d032c97bb34287b4888146ed355299a9ac2a69887162",
+      "bytes": 2479,
+      "sha256_after_logged_updates": "8db2c9f7a34517725731d032c97bb34287b4888146ed355299a9ac2a69887162"
+    },
+    "tools/probe_v23_autoregressive_routes.py": {
+      "timestamp": "2026-11-27T18:57:29.957Z",
+      "source": "logged add patch",
+      "sha256": "7b45348a2be970fde11b8a51413aaaf53b1c425e4006a9ee7f37d25a864362a6",
+      "bytes": 10215,
+      "sha256_after_logged_updates": "a95d2dfbfd578855d1a617bd3c9d41258e373758b6e9db5423e1f2c3932e90d4"
+    },
+    "tools/refine_v23_metric_risk.py": {
+      "timestamp": "2026-11-27T19:01:44.078Z",
+      "source": "logged add patch",
+      "sha256": "ae05d9907cd62d7b3f3f8f5f9a8c964b8fa2cd188279a402100ac4f80270b37e",
+      "bytes": 7184,
+      "sha256_after_logged_updates": "09950a2347d632dfd884be615fa4b42842b55dc77a5e45d284b4f012d2be2e0e"
+    },
+    "tools/measure_v23_route_decision.py": {
+      "timestamp": "2026-11-27T19:02:57.352Z",
+      "source": "logged add patch",
+      "sha256": "73d5027e4007b58f8b6addc216acdaf7891a2e6dec5f6b06ec9142cbd4af09a2",
+      "bytes": 3411,
+      "sha256_after_logged_updates": "a6b970b6ce4318b055a131c47d40e9a09659bf6feac213bc159af0e87da5a351"
+    },
+    "tools/train_v24_onpolicy_critic.py": {
+      "timestamp": "2026-11-27T19:07:39.714Z",
+      "source": "logged add patch",
+      "sha256": "cd8410fa90bc9f48049b57eaaf57b9ab6833b52abcb350fdc60f3bea04e7e07e",
+      "bytes": 5522,
+      "sha256_after_logged_updates": "cd8410fa90bc9f48049b57eaaf57b9ab6833b52abcb350fdc60f3bea04e7e07e"
+    },
+    "tools/measure_v25_matched_decoding.py": {
+      "timestamp": "2026-11-27T19:11:46.723Z",
+      "source": "logged add patch",
+      "sha256": "40fc92f7c6e6b25038f104fe0863516d379444fb4cba3fe97e61dcbba14709d8",
+      "bytes": 3914,
+      "sha256_after_logged_updates": "40fc92f7c6e6b25038f104fe0863516d379444fb4cba3fe97e61dcbba14709d8"
+    },
+    "tools/probe_v26_incumbent_risk.py": {
+      "timestamp": "2026-11-27T19:14:05.686Z",
+      "source": "logged add patch",
+      "sha256": "3e7887fc434bed95b644242e05164e9971a9d2d645dab8446dd16ba8c27b7567",
+      "bytes": 7031,
+      "sha256_after_logged_updates": "3e7887fc434bed95b644242e05164e9971a9d2d645dab8446dd16ba8c27b7567"
+    },
+    "tools/train_v27_energy_ensemble.py": {
+      "timestamp": "2026-11-27T19:18:19.443Z",
+      "source": "logged add patch",
+      "sha256": "a4f985ecab4a3816cf3f7f48fdb4178a3b514c85bf6b5997a5e20e3f2648e40b",
+      "bytes": 4166,
+      "sha256_after_logged_updates": "a4f985ecab4a3816cf3f7f48fdb4178a3b514c85bf6b5997a5e20e3f2648e40b"
+    },
+    "tools/probe_v28_incumbent_calibration.py": {
+      "timestamp": "2026-11-27T19:19:55.104Z",
+      "source": "logged add patch",
+      "sha256": "ac5b4d7c25afdace657d18d9f31305835c83b8fbfdff06e41a3d0ca9c534dfa3",
+      "bytes": 2730,
+      "sha256_after_logged_updates": "ac5b4d7c25afdace657d18d9f31305835c83b8fbfdff06e41a3d0ca9c534dfa3"
+    },
+    "tools/measure_v27_energy_ensemble.py": {
+      "timestamp": "2026-11-27T19:20:54.674Z",
+      "source": "logged add patch",
+      "sha256": "534d1a904989cfc4ac3dd0e5693686a69164d33b4c7c0182f406945bf2f2088b",
+      "bytes": 4672,
+      "sha256_after_logged_updates": "534d1a904989cfc4ac3dd0e5693686a69164d33b4c7c0182f406945bf2f2088b"
+    },
+    "tools/probe_v29_final_route_decision.py": {
+      "timestamp": "2026-11-27T19:23:01.889Z",
+      "source": "logged add patch",
+      "sha256": "bfc406c64adf5212bc4094de8eb4260b4243d7e0ccf17ebe3936ee80f342888e",
+      "bytes": 5037,
+      "sha256_after_logged_updates": "bfc406c64adf5212bc4094de8eb4260b4243d7e0ccf17ebe3936ee80f342888e"
+    },
+    "spatialforge_v30/pilot.py": {
+      "timestamp": "2026-11-27T19:30:48.838Z",
+      "source": "logged add patch",
+      "sha256": "d2fdd5e3243a16a8ad50512f8934befd1fc4a9eb249adb43b48383ea3cedcaa8",
+      "bytes": 17938,
+      "sha256_after_logged_updates": "a2fd3cf26669a574714ddb9a71844dddfc48ba633275a731f959038d7426a9bd"
+    },
+    "tools/build_v30_t4_pilot.py": {
+      "timestamp": "2026-11-27T19:32:56.680Z",
+      "source": "logged add patch",
+      "sha256": "ba6574528660c912864ba0d79fb9a87c45bcaec0a79c887c8f74c398725c669c",
+      "bytes": 14169,
+      "sha256_after_logged_updates": "241c92da220ab0ac4efec281440a64acd63e33ed63244614115889e94fd658dd"
+    },
+    "tools/probe_v31_expanded_vehicle.py": {
+      "timestamp": "2026-11-28T10:28:22.652Z",
+      "source": "logged add patch",
+      "sha256": "8ed773c1949263c172c45b471cf8cb92f4c7a0404988cd4e847a80330dc1fc39",
+      "bytes": 4342,
+      "sha256_after_logged_updates": "8ed773c1949263c172c45b471cf8cb92f4c7a0404988cd4e847a80330dc1fc39"
+    },
+    "tools/probe_v32_joint_vehicle_refit.py": {
+      "timestamp": "2026-11-28T10:30:04.721Z",
+      "source": "logged add patch",
+      "sha256": "ae66f358eb2f14091ed75c19fa756e5d3cbe05bab91c58a694f3d952c9a30221",
+      "bytes": 5633,
+      "sha256_after_logged_updates": "b22f0927adbb03fd4a087f18abf6525c19aad89bf1e9dbf38965ff701a3bd133"
+    },
+    "tools/probe_v33_expanded_walking.py": {
+      "timestamp": "2026-11-28T10:32:08.721Z",
+      "source": "logged add patch",
+      "sha256": "96f0982ad1cfc0bcb4ab5e1677a28192a46d6a722ff4fd684aefbfef8b9c8b0c",
+      "bytes": 4285,
+      "sha256_after_logged_updates": "c0cb90b7b02b30fff2bd59b7e065d8ea79e422f0aa08255455c5fc5ad9ecc61a"
+    },
+    "tools/probe_v35_metric_walking.py": {
+      "timestamp": "2026-11-28T10:33:45.390Z",
+      "source": "logged add patch",
+      "sha256": "19683cfb6569db3f7920638748a181a2b6154d0c436f54b3ad6eb7e11ebcdc4e",
+      "bytes": 5890,
+      "sha256_after_logged_updates": "19683cfb6569db3f7920638748a181a2b6154d0c436f54b3ad6eb7e11ebcdc4e"
+    },
+    "tools/prepare_v37_seen_inputs.py": {
+      "timestamp": "2026-11-28T10:36:15.979Z",
+      "source": "logged add patch",
+      "sha256": "0372e5eccb934d5268a1e03838c35573313851f2db5210305d155c3b13a826c0",
+      "bytes": 4094,
+      "sha256_after_logged_updates": "0372e5eccb934d5268a1e03838c35573313851f2db5210305d155c3b13a826c0"
+    },
+    "tools/probe_v38_visual_routing.py": {
+      "timestamp": "2026-11-28T10:37:34.192Z",
+      "source": "logged add patch",
+      "sha256": "7583cd7f628a763f27670c2827f0d72a346614c47ce66527fc2869cba8154d31",
+      "bytes": 2826,
+      "sha256_after_logged_updates": "888e80a6bba7a301d988028f8c64a5cc4079b5e71144612218bbb2a44912a466"
+    },
+    "tools/probe_v37_pretrained_adaptation.py": {
+      "timestamp": "2026-11-28T10:38:16.590Z",
+      "source": "logged add patch",
+      "sha256": "2adf793a69ef4c5aac2b62120612c91445235089dca9238f02a17f8e136df58e",
+      "bytes": 4696,
+      "sha256_after_logged_updates": "2adf793a69ef4c5aac2b62120612c91445235089dca9238f02a17f8e136df58e"
+    },
+    "tools/export_v40_visual_routing_refit.py": {
+      "timestamp": "2026-11-28T10:41:24.160Z",
+      "source": "logged add patch",
+      "sha256": "6574047f53792e6f26d717f5a38fd03df9db2fb8a32dc4a6dd8f876f99a4a05c",
+      "bytes": 10889,
+      "sha256_after_logged_updates": "6574047f53792e6f26d717f5a38fd03df9db2fb8a32dc4a6dd8f876f99a4a05c"
+    },
+    "tools/probe_v41_domain_route_critic.py": {
+      "timestamp": "2026-11-28T10:55:02.705Z",
+      "source": "logged add patch",
+      "sha256": "eb8be86c9954ed8925d158eacf7b0c6ae90a49cf288973b00553e4499db9413b",
+      "bytes": 8273,
+      "sha256_after_logged_updates": "43b337b5c0a1063859436b4c2b3e5db2458238072be899c5edc951ce72ab0e4c"
+    },
+    "tools/probe_v42_domain_stopping.py": {
+      "timestamp": "2026-11-28T10:56:57.035Z",
+      "source": "logged add patch",
+      "sha256": "6a5e868799150b06c5029f3ab89a5d0569d5306af0a8b18bd28ccaf0c0874faa",
+      "bytes": 3423,
+      "sha256_after_logged_updates": "6a5e868799150b06c5029f3ab89a5d0569d5306af0a8b18bd28ccaf0c0874faa"
+    },
+    "tools/probe_v45_instruction_context.py": {
+      "timestamp": "2026-11-28T11:00:15.537Z",
+      "source": "logged add patch",
+      "sha256": "efbf936f8c2d800cb17b13db2aa8716e4f41628030daa6d37b3743f07ee50fe4",
+      "bytes": 3488,
+      "sha256_after_logged_updates": "efbf936f8c2d800cb17b13db2aa8716e4f41628030daa6d37b3743f07ee50fe4"
+    },
+    "tools/probe_v46_route_context.py": {
+      "timestamp": "2026-11-28T11:03:29.812Z",
+      "source": "logged add patch",
+      "sha256": "bc9e5db29ed81b248173f06a4bb22cd86e32443aa0b4d95ea1010316d145984e",
+      "bytes": 6741,
+      "sha256_after_logged_updates": "bc9e5db29ed81b248173f06a4bb22cd86e32443aa0b4d95ea1010316d145984e"
+    },
+    "tools/probe_v47_native_navigation.py": {
+      "timestamp": "2026-11-28T11:04:52.781Z",
+      "source": "logged add patch",
+      "sha256": "02c486fd97f4ba7429e3cd20f68aa53dfca7d5213c0bf00e1ee2ad52d4747a75",
+      "bytes": 2981,
+      "sha256_after_logged_updates": "02c486fd97f4ba7429e3cd20f68aa53dfca7d5213c0bf00e1ee2ad52d4747a75"
+    },
+    "tools/probe_v48_route_transport.py": {
+      "timestamp": "2026-11-28T11:10:38.912Z",
+      "source": "logged add patch",
+      "sha256": "5238aaaaab40926c871dc80b79e8ea5a255bc84c32f1920486715362d671d26b",
+      "bytes": 9323,
+      "sha256_after_logged_updates": "5238aaaaab40926c871dc80b79e8ea5a255bc84c32f1920486715362d671d26b"
+    },
+    "tools/audit_v40_walking_failures.py": {
+      "timestamp": "2026-11-28T11:11:30.743Z",
+      "source": "logged add patch",
+      "sha256": "ec054993d79207b6b4bd0203e33b11eb8c1536f63a9df1553fcff1cecc9f2785",
+      "bytes": 2577,
+      "sha256_after_logged_updates": "ec054993d79207b6b4bd0203e33b11eb8c1536f63a9df1553fcff1cecc9f2785"
+    },
+    "tools/probe_v49_turn_plan.py": {
+      "timestamp": "2026-11-28T11:13:03.832Z",
+      "source": "logged add patch",
+      "sha256": "d1901dba4559088f9ce60c9f5f91055d5a040bffd5a884239406f12db0b75162",
+      "bytes": 6450,
+      "sha256_after_logged_updates": "c55ed0bc0d6b0be0854671b81b758744d0854d3a76e71f88f37dcf4bc41f5686"
+    },
+    "tools/probe_v50_continuous_planning.py": {
+      "timestamp": "2026-11-28T11:19:04.233Z",
+      "source": "logged add patch",
+      "sha256": "1d247f559808925c940106a2c8b9d76f11846692c6757cfb9d18615f3fee81db",
+      "bytes": 6502,
+      "sha256_after_logged_updates": "1d247f559808925c940106a2c8b9d76f11846692c6757cfb9d18615f3fee81db"
+    },
+    "tools/probe_v51_turning_domain_expert.py": {
+      "timestamp": "2026-11-28T11:21:02.610Z",
+      "source": "logged add patch",
+      "sha256": "d2b48f8bf0cf27c07db2bd6ce0f21d38108dd4b2dc8ee8eb767ca805390d6f9f",
+      "bytes": 6894,
+      "sha256_after_logged_updates": "d2b48f8bf0cf27c07db2bd6ce0f21d38108dd4b2dc8ee8eb767ca805390d6f9f"
+    },
+    "tools/prepare_v52_highres_vehicle.py": {
+      "timestamp": "2026-11-28T11:24:30.718Z",
+      "source": "logged add patch",
+      "sha256": "3fb73d5a9539840fec0631df5c6538daa31abae207457b805f43b2f23fa85004",
+      "bytes": 2496,
+      "sha256_after_logged_updates": "ecb12cdc1b22e652940ca9a7281dbd6c1f3569f73f0b168bbe8a12b84cb31e95"
+    },
+    "tools/export_v54_highres_vehicle.py": {
+      "timestamp": "2026-11-28T11:32:30.748Z",
+      "source": "logged add patch",
+      "sha256": "dc2d8a00fbb959c657da2ce2663b989d34f8892dfa0bedead2a9632531d32a2a",
+      "bytes": 6305,
+      "sha256_after_logged_updates": "dc2d8a00fbb959c657da2ce2663b989d34f8892dfa0bedead2a9632531d32a2a"
+    },
+    "tools/prepare_v55_word_context.py": {
+      "timestamp": "2026-11-28T11:35:08.103Z",
+      "source": "logged add patch",
+      "sha256": "668454e816af0d8807a185b0e9851e722827603b18f4b46a59c1feef9c18fd1e",
+      "bytes": 1860,
+      "sha256_after_logged_updates": "668454e816af0d8807a185b0e9851e722827603b18f4b46a59c1feef9c18fd1e"
+    },
+    "tools/probe_v55_word_image_grounding.py": {
+      "timestamp": "2026-11-28T11:36:36.862Z",
+      "source": "logged add patch",
+      "sha256": "43792e766c2e19080f6119b08555c2c3fd3a8729e3fa7a2cc377bdec01b42da8",
+      "bytes": 8460,
+      "sha256_after_logged_updates": "fe79f28d1a6c7d4bf9fe55a2ee1c6ad104f019b58a1feb71f4e99181216ffd9d"
+    },
+    "tools/probe_v56_curvature_policy.py": {
+      "timestamp": "2026-11-28T11:40:23.612Z",
+      "source": "logged add patch",
+      "sha256": "7fffbe9f85d43d134ced8c2a53b95e78c5634ee83fb99240f62bbb2dc7e388bf",
+      "bytes": 8850,
+      "sha256_after_logged_updates": "7fffbe9f85d43d134ced8c2a53b95e78c5634ee83fb99240f62bbb2dc7e388bf"
+    },
+    "spatialforge_v57/__init__.py": {
+      "timestamp": "2026-11-28T12:01:05.079Z",
+      "source": "logged add patch",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1,
+      "sha256_after_logged_updates": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "spatialforge_v57/joint.py": {
+      "timestamp": "2026-11-28T12:01:05.079Z",
+      "source": "logged add patch",
+      "sha256": "bd1267866d44a29b141cf34b9abc3fd74c4cf06e4a83a261a5c6e54eed318f10",
+      "bytes": 18913,
+      "sha256_after_logged_updates": "dfa1932fb28f4b7aa3b29f34912b44d3e0ba74df325d7385b7cd70b9d5149aeb"
+    },
+    "tools/build_v57_joint_lora.py": {
+      "timestamp": "2026-11-28T12:06:05.539Z",
+      "source": "logged add patch",
+      "sha256": "e7af1e7530f0844c563117a5c22887c8adfc32d69cd00945db80908d8c28c3c6",
+      "bytes": 10413,
+      "sha256_after_logged_updates": "e7af1e7530f0844c563117a5c22887c8adfc32d69cd00945db80908d8c28c3c6"
+    },
+    "tools/refresh_v57_package.py": {
+      "timestamp": "2026-11-28T12:15:26.144Z",
+      "source": "logged add patch",
+      "sha256": "e07b538c8fef7487a6c88b3bb0b30ddf4db3cc3327d38e60614939d8dc0bb7f8",
+      "bytes": 3107,
+      "sha256_after_logged_updates": "9f5af16aa0d05d19394101d41c5aa409812884609251a16b8ad18a916b9b037e"
+    },
+    "tools/probe_v58_multimodal_routes.py": {
+      "timestamp": "2026-11-28T13:39:59.931Z",
+      "source": "logged add patch",
+      "sha256": "163e9556e0a2d72cd29518583cc492080a9652ff0a5eb587ba079018cb188201",
+      "bytes": 8334,
+      "sha256_after_logged_updates": "860b53ace6bfaa5ec5d61b1553030a6cd2e4dba92ebf5bb92790099d01574b42"
+    },
+    "tools/export_v60_metric_routes.py": {
+      "timestamp": "2026-11-28T15:17:13.350Z",
+      "source": "logged add patch",
+      "sha256": "5e60c8b470bc16b972462a330770ae69043f0ff5f4d7371937fd9b4095cf6f4d",
+      "bytes": 4774,
+      "sha256_after_logged_updates": "45e80f5c11220c2e60c7a39e5b9f84996a562f7542c76a6d22a40e6b7721ea68"
+    },
+    "tools/probe_v61_joint_language_routes.py": {
+      "timestamp": "2026-11-28T15:19:26.939Z",
+      "source": "logged add patch",
+      "sha256": "a9167fef53d1cc0333f0cb27bd6e06aded4c33034cb7a035a633221096c25fbb",
+      "bytes": 8429,
+      "sha256_after_logged_updates": "487da54bd42854d2b735fd937472cd059239ed9adc3a988807231fd60b45f26d"
+    },
+    "tools/probe_v62_continuous_ensemble.py": {
+      "timestamp": "2026-11-28T15:21:36.043Z",
+      "source": "logged add patch",
+      "sha256": "f95e2972cba0aef721a248522ffc762cacd8059753a31a345097cf28bee3401e",
+      "bytes": 2811,
+      "sha256_after_logged_updates": "f95e2972cba0aef721a248522ffc762cacd8059753a31a345097cf28bee3401e"
+    },
+    "tools/probe_v65_joint_patch_routes.py": {
+      "timestamp": "2026-11-28T15:38:36.644Z",
+      "source": "logged add patch",
+      "sha256": "483a77a7f65c1ada62d63b8f7e413d92a6b3150dddd2597a66976a4ce1a0e00b",
+      "bytes": 11673,
+      "sha256_after_logged_updates": "3436104b349d5678b5c522d6d91a8329d546b7bb8c32a93bb90d181b7bca96e0"
+    },
+    "tools/probe_v66_safe_route_improvement.py": {
+      "timestamp": "2026-11-28T15:41:03.746Z",
+      "source": "logged add patch",
+      "sha256": "b09d997f210b148394f1fb76e760d64ebf2b7704985e4dcc73f71d3a5c0b811e",
+      "bytes": 6291,
+      "sha256_after_logged_updates": "f08e8d8cc78e1155fe0d925c81805c80ec6de766d0c2bd9a3b9e59c75c0c6258"
+    },
+    "tools/prepare_v67_highres_joint_prefix.py": {
+      "timestamp": "2026-11-28T15:44:58.907Z",
+      "source": "logged add patch",
+      "sha256": "690c493f34f27c474c3d609289c94648a761f2589ead70e96df76e17b773398f",
+      "bytes": 4121,
+      "sha256_after_logged_updates": "b54f40b7781d507017e6cca810d00d6253878d0e8553ac293a70c0b4433a383c"
+    },
+    "tools/probe_v67_highres_joint_routes.py": {
+      "timestamp": "2026-11-28T15:46:53.834Z",
+      "source": "logged add patch",
+      "sha256": "281f227ab01260c1b329c0fae32ea1e14284bbd65ba933aed1b7c72ac23b745e",
+      "bytes": 1694,
+      "sha256_after_logged_updates": "69596825bc0f87aab41afcdcf49dc5518d4893d7f48582efa72a724458c76650"
+    },
+    "tools/probe_v68_structured_route_posterior.py": {
+      "timestamp": "2026-11-28T15:57:40.622Z",
+      "source": "logged add patch",
+      "sha256": "b8fe91832de806c1badf340d5777de91f70610c4e78f913840f735a6b5b6fd41",
+      "bytes": 10413,
+      "sha256_after_logged_updates": "19d7d37068aaf31ef4cbc41e49c25c331f14e86850b454687b111a771c78dc86"
+    },
+    "tools/probe_v69_native_decoder_risk.py": {
+      "timestamp": "2026-11-28T16:04:44.332Z",
+      "source": "logged add patch",
+      "sha256": "190f58b90b1f97ca16625dda5910f0673f14ce254659159d15d8b70d987dc605",
+      "bytes": 7563,
+      "sha256_after_logged_updates": "190f58b90b1f97ca16625dda5910f0673f14ce254659159d15d8b70d987dc605"
+    },
+    "tools/differentiable_official_heading.py": {
+      "timestamp": "2026-11-28T16:11:07.743Z",
+      "source": "logged add patch",
+      "sha256": "3d7cae75f964ceb916e8062adc8fd93f9f9974125914948033efc7b9e53c7669",
+      "bytes": 4171,
+      "sha256_after_logged_updates": "ae6786820b901c1dbc7ec732e6bce33e5ca017aed1e30a2e41384f56d6ec8b3e"
+    },
+    "tools/probe_v70_exact_heading_routes.py": {
+      "timestamp": "2026-11-28T16:16:36.622Z",
+      "source": "logged add patch",
+      "sha256": "12960b43e5563564d565cb34231e717fc3273eeaa3a9c461ad8858d19a22c7b5",
+      "bytes": 5631,
+      "sha256_after_logged_updates": "12960b43e5563564d565cb34231e717fc3273eeaa3a9c461ad8858d19a22c7b5"
+    },
+    "tools/probe_v71_grounded_official_risk.py": {
+      "timestamp": "2026-11-28T16:21:13.534Z",
+      "source": "logged add patch",
+      "sha256": "22bd0674a051d9df0794f1addbd322ed3440aaf56283f1c8aea5504b17a131b4",
+      "bytes": 1768,
+      "sha256_after_logged_updates": "22bd0674a051d9df0794f1addbd322ed3440aaf56283f1c8aea5504b17a131b4"
+    },
+    "tools/prepare_v72_correct_route_rewards.py": {
+      "timestamp": "2026-11-28T16:26:27.977Z",
+      "source": "logged add patch",
+      "sha256": "74c0ee05b6021f10c53e7501f722220719baada75b73dad08ceb7b0acd6addc0",
+      "bytes": 3919,
+      "sha256_after_logged_updates": "74c0ee05b6021f10c53e7501f722220719baada75b73dad08ceb7b0acd6addc0"
+    },
+    "tools/probe_v72_corrected_route_critic.py": {
+      "timestamp": "2026-11-28T16:30:22.233Z",
+      "source": "logged add patch",
+      "sha256": "99b01fedcaa4604be7118e499cbf600f4560f1bcd3c4b42de62fce42d9492c88",
+      "bytes": 8416,
+      "sha256_after_logged_updates": "99b01fedcaa4604be7118e499cbf600f4560f1bcd3c4b42de62fce42d9492c88"
+    },
+    "tools/prepare_v73_perception_outputs.py": {
+      "timestamp": "2026-11-28T16:54:39.786Z",
+      "source": "logged add patch",
+      "sha256": "d8d8fbc125eaba24acb86b36b8545e76bc2ad5967331b7e5a4bd4dc8020f04a7",
+      "bytes": 4222,
+      "sha256_after_logged_updates": "d8d8fbc125eaba24acb86b36b8545e76bc2ad5967331b7e5a4bd4dc8020f04a7"
+    },
+    "tools/probe_v74_perception_route_fusion.py": {
+      "timestamp": "2026-11-28T17:00:28.794Z",
+      "source": "logged add patch",
+      "sha256": "0792686b13133260a895165d1ef76b1e6d2dbf1d3046916ad7394b39ce16dfd8",
+      "bytes": 5180,
+      "sha256_after_logged_updates": "0792686b13133260a895165d1ef76b1e6d2dbf1d3046916ad7394b39ce16dfd8"
+    }
+  },
+  "unapplied_updates": [
+    {
+      "path": "tools/verify_v9.py",
+      "timestamp": "2026-11-17T13:36:50.104Z"
+    },
+    {
+      "path": "README.md",
+      "timestamp": "2026-11-17T13:37:50.942Z"
+    },
+    {
+      "path": "spatialforge_v9/evaluation.py",
+      "timestamp": "2026-11-17T13:38:26.038Z"
+    },
+    {
+      "path": "spatialforge_v9/export.py",
+      "timestamp": "2026-11-17T13:38:26.038Z"
+    },
+    {
+      "path": "tools/build_v9.py",
+      "timestamp": "2026-11-17T13:38:26.038Z"
+    },
+    {
+      "path": "notebooks/SpatialForge_v9_README.md",
+      "timestamp": "2026-11-17T13:38:26.038Z"
+    },
+    {
+      "path": "tools/verify_v9.py",
+      "timestamp": "2026-11-17T13:39:05.445Z"
+    },
+    {
+      "path": "tools/build_v9.py",
+      "timestamp": "2026-11-18T10:26:12.353Z"
+    },
+    {
+      "path": "spatialforge_v7/training.py",
+      "timestamp": "2026-11-18T10:26:12.353Z"
+    },
+    {
+      "path": "tools/verify_v9.py",
+      "timestamp": "2026-11-18T10:26:25.014Z"
+    },
+    {
+      "path": "spatialforge_v9/grounding.py",
+      "timestamp": "2026-11-18T10:42:25.623Z"
+    },
+    {
+      "path": "tools/verify_v9.py",
+      "timestamp": "2026-11-18T10:42:25.623Z"
+    },
+    {
+      "path": "spatialforge_v9/export.py",
+      "timestamp": "2026-11-18T10:55:33.770Z"
+    },
+    {
+      "path": "notebooks/SpatialForge_v9_README.md",
+      "timestamp": "2026-11-18T10:56:24.041Z"
+    },
+    {
+      "path": "spatialforge_v10/critic.py",
+      "timestamp": "2026-11-18T11:06:23.646Z"
+    },
+    {
+      "path": "tools/build_v10.py",
+      "timestamp": "2026-11-18T11:09:48.790Z"
+    },
+    {
+      "path": "spatialforge_v10/evaluation.py",
+      "timestamp": "2026-11-18T11:09:48.790Z"
+    },
+    {
+      "path": "spatialforge_v10/critic.py",
+      "timestamp": "2026-11-18T11:11:32.674Z"
+    },
+    {
+      "path": "tools/build_v10.py",
+      "timestamp": "2026-11-18T11:11:32.674Z"
+    },
+    {
+      "path": "tools/verify_v10.py",
+      "timestamp": "2026-11-18T11:13:08.648Z"
+    },
+    {
+      "path": "spatialforge_v10/candidates.py",
+      "timestamp": "2026-11-18T11:16:05.971Z"
+    },
+    {
+      "path": "spatialforge_v10/critic.py",
+      "timestamp": "2026-11-18T11:16:05.971Z"
+    },
+    {
+      "path": "spatialforge_v10/export.py",
+      "timestamp": "2026-11-18T11:16:05.971Z"
+    },
+    {
+      "path": "README.md",
+      "timestamp": "2026-11-18T11:16:05.971Z"
+    },
+    {
+      "path": "spatialforge_v10/evaluation.py",
+      "timestamp": "2026-11-18T14:04:30.729Z"
+    },
+    {
+      "path": "tools/verify_v10_policy.py",
+      "timestamp": "2026-11-18T14:05:14.837Z"
+    },
+    {
+      "path": "spatialforge_v10/features.py",
+      "timestamp": "2026-11-18T14:25:59.677Z"
+    },
+    {
+      "path": "tools/verify_v10.py",
+      "timestamp": "2026-11-18T14:25:59.677Z"
+    },
+    {
+      "path": "notebooks/SpatialForge_v10_Selection_Audit.py",
+      "timestamp": "2026-11-18T14:27:16.789Z"
+    },
+    {
+      "path": "README.md",
+      "timestamp": "2026-11-18T14:28:31.276Z"
+    },
+    {
+      "path": "notebooks/SpatialForge_v10_README.md",
+      "timestamp": "2026-11-18T14:28:31.276Z"
+    },
+    {
+      "path": "spatialforge_v11/storage.py",
+      "timestamp": "2026-11-18T14:41:03.461Z"
+    },
+    {
+      "path": "spatialforge_v11/model.py",
+      "timestamp": "2026-11-18T14:43:42.352Z"
+    },
+    {
+      "path": "spatialforge_v11/model.py",
+      "timestamp": "2026-11-18T14:54:08.506Z"
+    },
+    {
+      "path": "spatialforge_v11/training.py",
+      "timestamp": "2026-11-18T14:54:08.506Z"
+    },
+    {
+      "path": "spatialforge_v11/model.py",
+      "timestamp": "2026-11-18T14:56:45.626Z"
+    },
+    {
+      "path": "tools/build_v11.py",
+      "timestamp": "2026-11-18T14:56:45.626Z"
+    },
+    {
+      "path": "tools/verify_v11.py",
+      "timestamp": "2026-11-18T14:56:45.626Z"
+    },
+    {
+      "path": "spatialforge_v11/training.py",
+      "timestamp": "2026-11-18T15:00:58.377Z"
+    },
+    {
+      "path": "spatialforge_v11/training.py",
+      "timestamp": "2026-11-18T15:03:25.986Z"
+    },
+    {
+      "path": "tools/verify_v11.py",
+      "timestamp": "2026-11-18T15:03:25.986Z"
+    },
+    {
+      "path": "README.md",
+      "timestamp": "2026-11-18T15:06:01.078Z"
+    },
+    {
+      "path": "spatialforge_v11/model.py",
+      "timestamp": "2026-11-18T15:07:59.180Z"
+    },
+    {
+      "path": "tools/build_v11.py",
+      "timestamp": "2026-11-18T15:07:59.180Z"
+    },
+    {
+      "path": "notebooks/SpatialForge_v11_README.md",
+      "timestamp": "2026-11-18T15:07:59.180Z"
+    },
+    {
+      "path": "tools/audit_v11_cached_routes.py",
+      "timestamp": "2026-11-24T16:47:08.038Z"
+    },
+    {
+      "path": "tools/build_v12.py",
+      "timestamp": "2026-11-24T16:54:59.723Z"
+    },
+    {
+      "path": "reports/observed_test_results.json",
+      "timestamp": "2026-11-24T16:56:04.063Z"
+    },
+    {
+      "path": "spatialforge_v12/fast_upgrade.py",
+      "timestamp": "2026-11-24T16:56:04.063Z"
+    },
+    {
+      "path": "spatialforge_v13/inference_rescue.py",
+      "timestamp": "2026-11-24T17:23:48.818Z"
+    },
+    {
+      "path": "spatialforge_v13/inference_rescue.py",
+      "timestamp": "2026-11-24T17:25:24.638Z"
+    },
+    {
+      "path": "reports/observed_test_results.json",
+      "timestamp": "2026-11-24T17:25:24.638Z"
+    },
+    {
+      "path": "spatialforge_v13/inference_rescue.py",
+      "timestamp": "2026-11-25T09:01:07.545Z"
+    },
+    {
+      "path": "tools/build_v13.py",
+      "timestamp": "2026-11-25T09:01:07.545Z"
+    },
+    {
+      "path": "tools/verify_v13.py",
+      "timestamp": "2026-11-25T09:01:33.840Z"
+    },
+    {
+      "path": "spatialforge_v13/inference_rescue.py",
+      "timestamp": "2026-11-25T09:21:04.874Z"
+    },
+    {
+      "path": "tools/build_v13.py",
+      "timestamp": "2026-11-25T09:21:04.874Z"
+    },
+    {
+      "path": "tools/verify_v13.py",
+      "timestamp": "2026-11-25T09:21:32.206Z"
+    },
+    {
+      "path": "spatialforge_v18/model.py",
+      "timestamp": "2026-11-26T18:30:25.706Z"
+    },
+    {
+      "path": "spatialforge_v18/run.py",
+      "timestamp": "2026-11-26T18:31:09.697Z"
+    },
+    {
+      "path": "spatialforge_v18/run.py",
+      "timestamp": "2026-11-26T18:33:42.959Z"
+    },
+    {
+      "path": "spatialforge_v18/run.py",
+      "timestamp": "2026-11-26T18:34:15.989Z"
+    },
+    {
+      "path": "tools/verify_v18.py",
+      "timestamp": "2026-11-26T18:34:15.989Z"
+    },
+    {
+      "path": "tools/probe_v15_vehicle_fidelity.py",
+      "timestamp": "2026-11-27T10:56:32.194Z"
+    },
+    {
+      "path": ".gitignore",
+      "timestamp": "2026-11-27T10:57:18.621Z"
+    },
+    {
+      "path": "tools/probe_stopping_distribution.py",
+      "timestamp": "2026-11-27T11:06:17.419Z"
+    },
+    {
+      "path": "tools/probe_shape_distribution.py",
+      "timestamp": "2026-11-27T11:09:22.392Z"
+    },
+    {
+      "path": "tools/probe_shape_distribution.py",
+      "timestamp": "2026-11-27T11:09:29.320Z"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:18:38.966Z"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:20:24.368Z"
+    },
+    {
+      "path": "tools/download_mobileclip_checkpoint.py",
+      "timestamp": "2026-11-27T11:20:42.172Z"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:21:55.092Z"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:23:48.358Z"
+    },
+    {
+      "path": "tools/probe_mobileclip_route_modes.py",
+      "timestamp": "2026-11-27T11:23:48.358Z"
+    },
+    {
+      "path": "tools/probe_mobileclip_route_modes.py",
+      "timestamp": "2026-11-27T11:28:16.077Z"
+    },
+    {
+      "path": "tools/prepare_mobileclip_tokens.py",
+      "timestamp": "2026-11-27T11:34:52.126Z"
+    },
+    {
+      "path": "tools/probe_mobileclip_word_grounding.py",
+      "timestamp": "2026-11-27T11:36:11.303Z"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:39:21.990Z"
+    },
+    {
+      "path": "tools/probe_mobileclip_word_grounding.py",
+      "timestamp": "2026-11-27T11:39:21.990Z"
+    },
+    {
+      "path": "tools/prepare_mobileclip_tokens.py",
+      "timestamp": "2026-11-27T11:43:38.464Z"
+    },
+    {
+      "path": "tools/probe_mobileclip_word_grounding.py",
+      "timestamp": "2026-11-27T11:43:38.464Z"
+    },
+    {
+      "path": "tools/prepare_mobileclip_tokens.py",
+      "timestamp": "2026-11-27T11:47:42.929Z"
+    },
+    {
+      "path": "tools/dino_route_features.py",
+      "timestamp": "2026-11-27T12:02:20.072Z"
+    },
+    {
+      "path": "tools/export_context_grounding.py",
+      "timestamp": "2026-11-27T12:06:44.059Z"
+    },
+    {
+      "path": "tools/probe_training_route_energy.py",
+      "timestamp": "2026-11-27T12:12:16.110Z"
+    },
+    {
+      "path": "tools/probe_training_route_energy.py",
+      "timestamp": "2026-11-27T12:15:07.967Z"
+    },
+    {
+      "path": "tools/probe_training_route_energy.py",
+      "timestamp": "2026-11-27T12:15:47.691Z"
+    },
+    {
+      "path": "tools/probe_spatial_route_energy.py",
+      "timestamp": "2026-11-27T12:21:20.063Z"
+    },
+    {
+      "path": "tools/measure_training_refinement_stack.py",
+      "timestamp": "2026-11-27T12:22:16.125Z"
+    },
+    {
+      "path": "tools/prepare_visual_navigation_adaptation.py",
+      "timestamp": "2026-11-27T12:26:22.712Z"
+    },
+    {
+      "path": "tools/probe_joint_visual_route_energy.py",
+      "timestamp": "2026-11-27T12:34:08.292Z"
+    },
+    {
+      "path": "tools/probe_spatial_route_energy.py",
+      "timestamp": "2026-11-27T12:36:30.934Z"
+    },
+    {
+      "path": "tools/probe_joint_visual_route_energy.py",
+      "timestamp": "2026-11-27T12:36:30.934Z"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_images.py",
+      "timestamp": "2026-11-27T12:48:09.970Z"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_images.py",
+      "timestamp": "2026-11-27T12:49:19.688Z"
+    },
+    {
+      "path": "tools/dino_route_features.py",
+      "timestamp": "2026-11-27T12:49:19.688Z"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_ranges.py",
+      "timestamp": "2026-11-27T13:05:28.279Z"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_ranges.py",
+      "timestamp": "2026-11-27T13:06:04.580Z"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_ranges.py",
+      "timestamp": "2026-11-27T13:11:29.588Z"
+    },
+    {
+      "path": "tools/probe_vehicle_visual_kernel.py",
+      "timestamp": "2026-11-27T13:30:51.351Z"
+    },
+    {
+      "path": "tools/probe_vehicle_visual_kernel.py",
+      "timestamp": "2026-11-27T13:37:05.605Z"
+    },
+    {
+      "path": "tools/export_navigation_grounded_vehicle.py",
+      "timestamp": "2026-11-27T13:54:40.684Z"
+    },
+    {
+      "path": "tools/probe_navigation_pretrained_routes.py",
+      "timestamp": "2026-11-27T13:57:09.797Z"
+    },
+    {
+      "path": "tools/probe_navigation_pretrained_routes.py",
+      "timestamp": "2026-11-27T13:57:20.282Z"
+    },
+    {
+      "path": "tools/probe_navigation_pretrained_routes.py",
+      "timestamp": "2026-11-27T13:58:03.044Z"
+    },
+    {
+      "path": "tools/verify_navigation_vehicle_export.py",
+      "timestamp": "2026-11-27T13:58:03.044Z"
+    },
+    {
+      "path": "tools/export_navigation_grounded_vehicle.py",
+      "timestamp": "2026-11-27T14:01:11.511Z"
+    },
+    {
+      "path": "tools/verify_navigation_vehicle_export.py",
+      "timestamp": "2026-11-27T14:01:11.511Z"
+    },
+    {
+      "path": "tools/export_navigation_grounded_vehicle.py",
+      "timestamp": "2026-11-27T14:02:15.169Z"
+    },
+    {
+      "path": "tools/fetch_lelan_checkpoint.py",
+      "timestamp": "2026-11-27T14:14:49.932Z"
+    },
+    {
+      "path": "tools/probe_metric_route_kernel.py",
+      "timestamp": "2026-11-27T14:17:01.170Z"
+    },
+    {
+      "path": "tools/probe_metric_route_kernel.py",
+      "timestamp": "2026-11-27T14:17:12.182Z"
+    },
+    {
+      "path": "tools/probe_metric_route_kernel.py",
+      "timestamp": "2026-11-27T14:18:01.003Z"
+    },
+    {
+      "path": "tools/fetch_lelan_checkpoint.py",
+      "timestamp": "2026-11-27T14:18:01.003Z"
+    },
+    {
+      "path": "tools/fetch_lelan_checkpoint.py",
+      "timestamp": "2026-11-27T14:18:23.124Z"
+    },
+    {
+      "path": "tools/omnivla_navigation_encoder.py",
+      "timestamp": "2026-11-27T14:23:24.472Z"
+    },
+    {
+      "path": "tools/probe_navigation_pretrained_routes.py",
+      "timestamp": "2026-11-27T14:26:21.168Z"
+    },
+    {
+      "path": "tools/omnivla_navigation_encoder.py",
+      "timestamp": "2026-11-27T14:29:42.437Z"
+    },
+    {
+      "path": "tools/omnivla_navigation_encoder.py",
+      "timestamp": "2026-11-27T14:31:02.823Z"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-27T14:38:11.454Z"
+    },
+    {
+      "path": "tools/paired_route_utility.py",
+      "timestamp": "2026-11-27T14:42:16.405Z"
+    },
+    {
+      "path": "tools/probe_complete_route_flow.py",
+      "timestamp": "2026-11-27T14:42:16.405Z"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-27T14:43:01.371Z"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-27T14:45:55.016Z"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-27T14:51:08.413Z"
+    },
+    {
+      "path": "tools/train_omnivla_more_seeds.py",
+      "timestamp": "2026-11-27T18:18:51.699Z"
+    },
+    {
+      "path": "tools/measure_v19_paired.py",
+      "timestamp": "2026-11-27T18:20:08.745Z"
+    },
+    {
+      "path": "tools/export_v19_verified.py",
+      "timestamp": "2026-11-27T18:20:08.745Z"
+    },
+    {
+      "path": "tools/export_v19_best_routes.py",
+      "timestamp": "2026-11-27T18:20:19.525Z"
+    },
+    {
+      "path": "tools/probe_v20_domain_utility.py",
+      "timestamp": "2026-11-27T18:33:51.282Z"
+    },
+    {
+      "path": "tools/probe_v20_vehicle_rbf.py",
+      "timestamp": "2026-11-27T18:35:13.015Z"
+    },
+    {
+      "path": "tools/probe_v21_matched_pool.py",
+      "timestamp": "2026-11-27T18:42:54.503Z"
+    },
+    {
+      "path": "tools/measure_v23_route_decision.py",
+      "timestamp": "2026-11-27T19:03:51.479Z"
+    },
+    {
+      "path": "tools/refine_v23_metric_risk.py",
+      "timestamp": "2026-11-27T19:06:08.300Z"
+    },
+    {
+      "path": "tools/measure_v23_route_decision.py",
+      "timestamp": "2026-11-27T19:09:39.383Z"
+    },
+    {
+      "path": "tools/probe_v23_autoregressive_routes.py",
+      "timestamp": "2026-11-27T19:15:41.473Z"
+    },
+    {
+      "path": "tools/build_v30_t4_pilot.py",
+      "timestamp": "2026-11-27T19:33:24.977Z"
+    },
+    {
+      "path": "spatialforge_v30/pilot.py",
+      "timestamp": "2026-11-27T19:36:22.531Z"
+    },
+    {
+      "path": "spatialforge_v30/pilot.py",
+      "timestamp": "2026-11-27T19:37:19.326Z"
+    },
+    {
+      "path": "spatialforge_v30/pilot.py",
+      "timestamp": "2026-11-27T19:38:18.860Z"
+    },
+    {
+      "path": "spatialforge_v30/pilot.py",
+      "timestamp": "2026-11-27T19:39:11.278Z"
+    },
+    {
+      "path": "tools/probe_v33_expanded_walking.py",
+      "timestamp": "2026-11-28T10:32:48.685Z"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T10:34:32.330Z"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-28T10:35:29.018Z"
+    },
+    {
+      "path": "tools/probe_v38_visual_routing.py",
+      "timestamp": "2026-11-28T10:39:19.125Z"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T10:39:19.125Z"
+    },
+    {
+      "path": "tools/probe_v41_domain_route_critic.py",
+      "timestamp": "2026-11-28T10:56:04.673Z"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T10:58:00.321Z"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-28T10:59:26.108Z"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-28T11:02:30.227Z"
+    },
+    {
+      "path": "tools/probe_v49_turn_plan.py",
+      "timestamp": "2026-11-28T11:13:45.405Z"
+    },
+    {
+      "path": "tools/probe_v49_turn_plan.py",
+      "timestamp": "2026-11-28T11:14:41.197Z"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T11:24:55.711Z"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:25:14.608Z"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:28:10.923Z"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T11:29:00.953Z"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:29:14.554Z"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:29:59.090Z"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:34:24.717Z"
+    },
+    {
+      "path": "tools/probe_v55_word_image_grounding.py",
+      "timestamp": "2026-11-28T11:37:35.208Z"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:02:16.325Z"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:03:59.891Z"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:07:40.632Z"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:09:27.981Z"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:10:45.938Z"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:11:35.536Z"
+    },
+    {
+      "path": "tools/refresh_v57_package.py",
+      "timestamp": "2026-11-28T12:15:32.354Z"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T15:10:37.167Z"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T15:11:43.090Z"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T15:12:44.748Z"
+    },
+    {
+      "path": "tools/probe_v61_joint_language_routes.py",
+      "timestamp": "2026-11-28T15:21:49.706Z"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T15:23:37.382Z"
+    },
+    {
+      "path": "tools/export_v60_metric_routes.py",
+      "timestamp": "2026-11-28T15:28:22.738Z"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T15:29:43.417Z"
+    },
+    {
+      "path": "tools/export_v60_metric_routes.py",
+      "timestamp": "2026-11-28T15:29:43.417Z"
+    },
+    {
+      "path": "tools/probe_v66_safe_route_improvement.py",
+      "timestamp": "2026-11-28T15:42:15.684Z"
+    },
+    {
+      "path": "tools/prepare_v67_highres_joint_prefix.py",
+      "timestamp": "2026-11-28T15:45:39.553Z"
+    },
+    {
+      "path": "tools/probe_v65_joint_patch_routes.py",
+      "timestamp": "2026-11-28T15:46:53.834Z"
+    },
+    {
+      "path": "tools/probe_v65_joint_patch_routes.py",
+      "timestamp": "2026-11-28T15:51:08.130Z"
+    },
+    {
+      "path": "tools/probe_v67_highres_joint_routes.py",
+      "timestamp": "2026-11-28T15:51:08.130Z"
+    },
+    {
+      "path": "tools/probe_v68_structured_route_posterior.py",
+      "timestamp": "2026-11-28T15:58:19.199Z"
+    },
+    {
+      "path": "tools/probe_v68_structured_route_posterior.py",
+      "timestamp": "2026-11-28T15:59:16.711Z"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T16:04:44.332Z"
+    },
+    {
+      "path": "tools/worldnav_metric_decision.py",
+      "timestamp": "2026-11-28T16:12:55.810Z"
+    },
+    {
+      "path": "tools/prepare_navigation_route_utilities.py",
+      "timestamp": "2026-11-28T16:12:55.810Z"
+    },
+    {
+      "path": "tools/differentiable_official_heading.py",
+      "timestamp": "2026-11-28T16:12:55.810Z"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T16:15:37.639Z"
+    },
+    {
+      "path": "tools/probe_v65_joint_patch_routes.py",
+      "timestamp": "2026-11-28T16:21:13.534Z"
+    }
+  ],
+  "warning": "Script text reconstructed from session log; only recorded edits applied when their hunks matched. Not all historical modifications or execution results have been verified. No code was executed.",
+  "update_replay_results": [
+    {
+      "path": "tools/verify_v9.py",
+      "timestamp": "2026-11-17T13:36:50.104Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v9.py\n"
+    },
+    {
+      "path": "spatialforge_v9/evaluation.py",
+      "timestamp": "2026-11-17T13:38:26.038Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v9/evaluation.py\n"
+    },
+    {
+      "path": "spatialforge_v9/export.py",
+      "timestamp": "2026-11-17T13:38:26.038Z",
+      "applied": false,
+      "detail": "Failed to find expected lines in /private/tmp/worldsense-early-recovery/spatialforge_v9/export.py:\n        print('Pilot/evaluation finished. No submission exported: use the full stage and pass the improvement check first. Review v9_validation.json.')\n"
+    },
+    {
+      "path": "tools/build_v9.py",
+      "timestamp": "2026-11-17T13:38:26.038Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v9.py\n"
+    },
+    {
+      "path": "tools/verify_v9.py",
+      "timestamp": "2026-11-17T13:39:05.445Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v9.py\n"
+    },
+    {
+      "path": "tools/build_v9.py",
+      "timestamp": "2026-11-18T10:26:12.353Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v9.py\n"
+    },
+    {
+      "path": "spatialforge_v7/training.py",
+      "timestamp": "2026-11-18T10:26:12.353Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v7/training.py\n"
+    },
+    {
+      "path": "tools/verify_v9.py",
+      "timestamp": "2026-11-18T10:26:25.014Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v9.py\n"
+    },
+    {
+      "path": "spatialforge_v9/grounding.py",
+      "timestamp": "2026-11-18T10:42:25.623Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v9/grounding.py\n"
+    },
+    {
+      "path": "tools/verify_v9.py",
+      "timestamp": "2026-11-18T10:42:25.623Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v9.py\n"
+    },
+    {
+      "path": "spatialforge_v9/export.py",
+      "timestamp": "2026-11-18T10:55:33.770Z",
+      "applied": false,
+      "detail": "Failed to find expected lines in /private/tmp/worldsense-early-recovery/spatialforge_v9/export.py:\ndef export_grounded_submission():\n    global clip\n    if not V9_REPORT['export_ready']:\n        print('Evaluation finished. No submission exported: full validation must pass the improvement check and 6"
+    },
+    {
+      "path": "spatialforge_v10/critic.py",
+      "timestamp": "2026-11-18T11:06:23.646Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v10/critic.py\n"
+    },
+    {
+      "path": "tools/build_v10.py",
+      "timestamp": "2026-11-18T11:09:48.790Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v10.py\n"
+    },
+    {
+      "path": "spatialforge_v10/evaluation.py",
+      "timestamp": "2026-11-18T11:09:48.790Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v10/evaluation.py\n"
+    },
+    {
+      "path": "spatialforge_v10/critic.py",
+      "timestamp": "2026-11-18T11:11:32.674Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v10/critic.py\n"
+    },
+    {
+      "path": "tools/build_v10.py",
+      "timestamp": "2026-11-18T11:11:32.674Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v10.py\n"
+    },
+    {
+      "path": "tools/verify_v10.py",
+      "timestamp": "2026-11-18T11:13:08.648Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v10.py\n"
+    },
+    {
+      "path": "spatialforge_v10/candidates.py",
+      "timestamp": "2026-11-18T11:16:05.971Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v10/candidates.py\n"
+    },
+    {
+      "path": "spatialforge_v10/critic.py",
+      "timestamp": "2026-11-18T11:16:05.971Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v10/critic.py\n"
+    },
+    {
+      "path": "spatialforge_v10/export.py",
+      "timestamp": "2026-11-18T11:16:05.971Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v10/export.py\n"
+    },
+    {
+      "path": "spatialforge_v10/evaluation.py",
+      "timestamp": "2026-11-18T14:04:30.729Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v10/evaluation.py\n"
+    },
+    {
+      "path": "tools/verify_v10_policy.py",
+      "timestamp": "2026-11-18T14:05:14.837Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v10_policy.py\n"
+    },
+    {
+      "path": "spatialforge_v10/features.py",
+      "timestamp": "2026-11-18T14:25:59.677Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v10/features.py\n"
+    },
+    {
+      "path": "tools/verify_v10.py",
+      "timestamp": "2026-11-18T14:25:59.677Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v10.py\n"
+    },
+    {
+      "path": "spatialforge_v11/storage.py",
+      "timestamp": "2026-11-18T14:41:03.461Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v11/storage.py\n"
+    },
+    {
+      "path": "spatialforge_v11/model.py",
+      "timestamp": "2026-11-18T14:43:42.352Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v11/model.py\n"
+    },
+    {
+      "path": "spatialforge_v11/model.py",
+      "timestamp": "2026-11-18T14:54:08.506Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v11/model.py\n"
+    },
+    {
+      "path": "spatialforge_v11/training.py",
+      "timestamp": "2026-11-18T14:54:08.506Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v11/training.py\n"
+    },
+    {
+      "path": "spatialforge_v11/model.py",
+      "timestamp": "2026-11-18T14:56:45.626Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v11/model.py\n"
+    },
+    {
+      "path": "tools/build_v11.py",
+      "timestamp": "2026-11-18T14:56:45.626Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v11.py\n"
+    },
+    {
+      "path": "tools/verify_v11.py",
+      "timestamp": "2026-11-18T14:56:45.626Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v11.py\n"
+    },
+    {
+      "path": "spatialforge_v11/training.py",
+      "timestamp": "2026-11-18T15:00:58.377Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v11/training.py\n"
+    },
+    {
+      "path": "spatialforge_v11/training.py",
+      "timestamp": "2026-11-18T15:03:25.986Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v11/training.py\n"
+    },
+    {
+      "path": "tools/verify_v11.py",
+      "timestamp": "2026-11-18T15:03:25.986Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v11.py\n"
+    },
+    {
+      "path": "spatialforge_v11/model.py",
+      "timestamp": "2026-11-18T15:07:59.180Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v11/model.py\n"
+    },
+    {
+      "path": "tools/build_v11.py",
+      "timestamp": "2026-11-18T15:07:59.180Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v11.py\n"
+    },
+    {
+      "path": "tools/audit_v11_cached_routes.py",
+      "timestamp": "2026-11-24T16:47:08.038Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/audit_v11_cached_routes.py\n"
+    },
+    {
+      "path": "tools/build_v12.py",
+      "timestamp": "2026-11-24T16:54:59.723Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v12.py\n"
+    },
+    {
+      "path": "spatialforge_v12/fast_upgrade.py",
+      "timestamp": "2026-11-24T16:56:04.063Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v12/fast_upgrade.py\n"
+    },
+    {
+      "path": "spatialforge_v13/inference_rescue.py",
+      "timestamp": "2026-11-24T17:23:48.818Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v13/inference_rescue.py\n"
+    },
+    {
+      "path": "spatialforge_v13/inference_rescue.py",
+      "timestamp": "2026-11-24T17:25:24.638Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v13/inference_rescue.py\n"
+    },
+    {
+      "path": "spatialforge_v13/inference_rescue.py",
+      "timestamp": "2026-11-25T09:01:07.545Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v13/inference_rescue.py\n"
+    },
+    {
+      "path": "tools/build_v13.py",
+      "timestamp": "2026-11-25T09:01:07.545Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v13.py\n"
+    },
+    {
+      "path": "tools/verify_v13.py",
+      "timestamp": "2026-11-25T09:01:33.840Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v13.py\n"
+    },
+    {
+      "path": "spatialforge_v13/inference_rescue.py",
+      "timestamp": "2026-11-25T09:21:04.874Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v13/inference_rescue.py\n"
+    },
+    {
+      "path": "tools/build_v13.py",
+      "timestamp": "2026-11-25T09:21:04.874Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v13.py\n"
+    },
+    {
+      "path": "tools/verify_v13.py",
+      "timestamp": "2026-11-25T09:21:32.206Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v13.py\n"
+    },
+    {
+      "path": "spatialforge_v18/model.py",
+      "timestamp": "2026-11-26T18:30:25.706Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v18/model.py\n"
+    },
+    {
+      "path": "spatialforge_v18/run.py",
+      "timestamp": "2026-11-26T18:31:09.697Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v18/run.py\n"
+    },
+    {
+      "path": "spatialforge_v18/run.py",
+      "timestamp": "2026-11-26T18:33:42.959Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v18/run.py\n"
+    },
+    {
+      "path": "spatialforge_v18/run.py",
+      "timestamp": "2026-11-26T18:34:15.989Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v18/run.py\n"
+    },
+    {
+      "path": "tools/verify_v18.py",
+      "timestamp": "2026-11-26T18:34:15.989Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_v18.py\n"
+    },
+    {
+      "path": "tools/probe_v15_vehicle_fidelity.py",
+      "timestamp": "2026-11-27T10:56:32.194Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v15_vehicle_fidelity.py\n"
+    },
+    {
+      "path": "tools/probe_stopping_distribution.py",
+      "timestamp": "2026-11-27T11:06:17.419Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_stopping_distribution.py\n"
+    },
+    {
+      "path": "tools/probe_shape_distribution.py",
+      "timestamp": "2026-11-27T11:09:22.392Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_shape_distribution.py\n"
+    },
+    {
+      "path": "tools/probe_shape_distribution.py",
+      "timestamp": "2026-11-27T11:09:29.320Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_shape_distribution.py\n"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:18:38.966Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_mobileclip_navigation.py\n"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:20:24.368Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_mobileclip_navigation.py\n"
+    },
+    {
+      "path": "tools/download_mobileclip_checkpoint.py",
+      "timestamp": "2026-11-27T11:20:42.172Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/download_mobileclip_checkpoint.py\n"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:21:55.092Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_mobileclip_navigation.py\n"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:23:48.358Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_mobileclip_navigation.py\n"
+    },
+    {
+      "path": "tools/probe_mobileclip_route_modes.py",
+      "timestamp": "2026-11-27T11:23:48.358Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_mobileclip_route_modes.py\n"
+    },
+    {
+      "path": "tools/probe_mobileclip_route_modes.py",
+      "timestamp": "2026-11-27T11:28:16.077Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_mobileclip_route_modes.py\n"
+    },
+    {
+      "path": "tools/prepare_mobileclip_tokens.py",
+      "timestamp": "2026-11-27T11:34:52.126Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_mobileclip_tokens.py\n"
+    },
+    {
+      "path": "tools/probe_mobileclip_word_grounding.py",
+      "timestamp": "2026-11-27T11:36:11.303Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_mobileclip_word_grounding.py\n"
+    },
+    {
+      "path": "tools/prepare_mobileclip_navigation.py",
+      "timestamp": "2026-11-27T11:39:21.990Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_mobileclip_navigation.py\n"
+    },
+    {
+      "path": "tools/probe_mobileclip_word_grounding.py",
+      "timestamp": "2026-11-27T11:39:21.990Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_mobileclip_word_grounding.py\n"
+    },
+    {
+      "path": "tools/prepare_mobileclip_tokens.py",
+      "timestamp": "2026-11-27T11:43:38.464Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_mobileclip_tokens.py\n"
+    },
+    {
+      "path": "tools/probe_mobileclip_word_grounding.py",
+      "timestamp": "2026-11-27T11:43:38.464Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_mobileclip_word_grounding.py\n"
+    },
+    {
+      "path": "tools/prepare_mobileclip_tokens.py",
+      "timestamp": "2026-11-27T11:47:42.929Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_mobileclip_tokens.py\n"
+    },
+    {
+      "path": "tools/export_context_grounding.py",
+      "timestamp": "2026-11-27T12:06:44.059Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/export_context_grounding.py\n"
+    },
+    {
+      "path": "tools/probe_training_route_energy.py",
+      "timestamp": "2026-11-27T12:12:16.110Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_training_route_energy.py\n"
+    },
+    {
+      "path": "tools/probe_training_route_energy.py",
+      "timestamp": "2026-11-27T12:15:07.967Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_training_route_energy.py\n"
+    },
+    {
+      "path": "tools/probe_training_route_energy.py",
+      "timestamp": "2026-11-27T12:15:47.691Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_training_route_energy.py\n"
+    },
+    {
+      "path": "tools/probe_spatial_route_energy.py",
+      "timestamp": "2026-11-27T12:21:20.063Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_spatial_route_energy.py\n"
+    },
+    {
+      "path": "tools/measure_training_refinement_stack.py",
+      "timestamp": "2026-11-27T12:22:16.125Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/measure_training_refinement_stack.py\n"
+    },
+    {
+      "path": "tools/prepare_visual_navigation_adaptation.py",
+      "timestamp": "2026-11-27T12:26:22.712Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_visual_navigation_adaptation.py\n"
+    },
+    {
+      "path": "tools/probe_joint_visual_route_energy.py",
+      "timestamp": "2026-11-27T12:34:08.292Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_joint_visual_route_energy.py\n"
+    },
+    {
+      "path": "tools/probe_spatial_route_energy.py",
+      "timestamp": "2026-11-27T12:36:30.934Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_spatial_route_energy.py\n"
+    },
+    {
+      "path": "tools/probe_joint_visual_route_energy.py",
+      "timestamp": "2026-11-27T12:36:30.934Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_joint_visual_route_energy.py\n"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_images.py",
+      "timestamp": "2026-11-27T12:48:09.970Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/cache_vehicle_initial_images.py\n"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_images.py",
+      "timestamp": "2026-11-27T12:49:19.688Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/cache_vehicle_initial_images.py\n"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_ranges.py",
+      "timestamp": "2026-11-27T13:05:28.279Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/cache_vehicle_initial_ranges.py\n"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_ranges.py",
+      "timestamp": "2026-11-27T13:06:04.580Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/cache_vehicle_initial_ranges.py\n"
+    },
+    {
+      "path": "tools/cache_vehicle_initial_ranges.py",
+      "timestamp": "2026-11-27T13:11:29.588Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/cache_vehicle_initial_ranges.py\n"
+    },
+    {
+      "path": "tools/probe_vehicle_visual_kernel.py",
+      "timestamp": "2026-11-27T13:30:51.351Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_vehicle_visual_kernel.py\n"
+    },
+    {
+      "path": "tools/probe_vehicle_visual_kernel.py",
+      "timestamp": "2026-11-27T13:37:05.605Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_vehicle_visual_kernel.py\n"
+    },
+    {
+      "path": "tools/export_navigation_grounded_vehicle.py",
+      "timestamp": "2026-11-27T13:54:40.684Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/export_navigation_grounded_vehicle.py\n"
+    },
+    {
+      "path": "tools/probe_navigation_pretrained_routes.py",
+      "timestamp": "2026-11-27T13:57:09.797Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_navigation_pretrained_routes.py\n"
+    },
+    {
+      "path": "tools/probe_navigation_pretrained_routes.py",
+      "timestamp": "2026-11-27T13:57:20.282Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_navigation_pretrained_routes.py\n"
+    },
+    {
+      "path": "tools/probe_navigation_pretrained_routes.py",
+      "timestamp": "2026-11-27T13:58:03.044Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_navigation_pretrained_routes.py\n"
+    },
+    {
+      "path": "tools/verify_navigation_vehicle_export.py",
+      "timestamp": "2026-11-27T13:58:03.044Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_navigation_vehicle_export.py\n"
+    },
+    {
+      "path": "tools/export_navigation_grounded_vehicle.py",
+      "timestamp": "2026-11-27T14:01:11.511Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/export_navigation_grounded_vehicle.py\n"
+    },
+    {
+      "path": "tools/verify_navigation_vehicle_export.py",
+      "timestamp": "2026-11-27T14:01:11.511Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/verify_navigation_vehicle_export.py\n"
+    },
+    {
+      "path": "tools/export_navigation_grounded_vehicle.py",
+      "timestamp": "2026-11-27T14:02:15.169Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/export_navigation_grounded_vehicle.py\n"
+    },
+    {
+      "path": "tools/fetch_lelan_checkpoint.py",
+      "timestamp": "2026-11-27T14:14:49.932Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/fetch_lelan_checkpoint.py\n"
+    },
+    {
+      "path": "tools/probe_metric_route_kernel.py",
+      "timestamp": "2026-11-27T14:17:01.170Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_metric_route_kernel.py\n"
+    },
+    {
+      "path": "tools/probe_metric_route_kernel.py",
+      "timestamp": "2026-11-27T14:17:12.182Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_metric_route_kernel.py\n"
+    },
+    {
+      "path": "tools/probe_metric_route_kernel.py",
+      "timestamp": "2026-11-27T14:18:01.003Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_metric_route_kernel.py\n"
+    },
+    {
+      "path": "tools/fetch_lelan_checkpoint.py",
+      "timestamp": "2026-11-27T14:18:01.003Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/fetch_lelan_checkpoint.py\n"
+    },
+    {
+      "path": "tools/fetch_lelan_checkpoint.py",
+      "timestamp": "2026-11-27T14:18:23.124Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/fetch_lelan_checkpoint.py\n"
+    },
+    {
+      "path": "tools/omnivla_navigation_encoder.py",
+      "timestamp": "2026-11-27T14:23:24.472Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/omnivla_navigation_encoder.py\n"
+    },
+    {
+      "path": "tools/probe_navigation_pretrained_routes.py",
+      "timestamp": "2026-11-27T14:26:21.168Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_navigation_pretrained_routes.py\n"
+    },
+    {
+      "path": "tools/omnivla_navigation_encoder.py",
+      "timestamp": "2026-11-27T14:29:42.437Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/omnivla_navigation_encoder.py\n"
+    },
+    {
+      "path": "tools/omnivla_navigation_encoder.py",
+      "timestamp": "2026-11-27T14:31:02.823Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/omnivla_navigation_encoder.py\n"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-27T14:38:11.454Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_omnivla_grounding.py\n"
+    },
+    {
+      "path": "tools/paired_route_utility.py",
+      "timestamp": "2026-11-27T14:42:16.405Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/paired_route_utility.py\n"
+    },
+    {
+      "path": "tools/probe_complete_route_flow.py",
+      "timestamp": "2026-11-27T14:42:16.405Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_complete_route_flow.py\n"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-27T14:43:01.371Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_omnivla_grounding.py\n"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-27T14:45:55.016Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_omnivla_grounding.py\n"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-27T14:51:08.413Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_omnivla_grounding.py\n"
+    },
+    {
+      "path": "tools/measure_v19_paired.py",
+      "timestamp": "2026-11-27T18:20:08.745Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/measure_v19_paired.py\n"
+    },
+    {
+      "path": "tools/export_v19_verified.py",
+      "timestamp": "2026-11-27T18:20:08.745Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/export_v19_verified.py\n"
+    },
+    {
+      "path": "tools/probe_v20_domain_utility.py",
+      "timestamp": "2026-11-27T18:33:51.282Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v20_domain_utility.py\n"
+    },
+    {
+      "path": "tools/probe_v20_vehicle_rbf.py",
+      "timestamp": "2026-11-27T18:35:13.015Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v20_vehicle_rbf.py\n"
+    },
+    {
+      "path": "tools/probe_v21_matched_pool.py",
+      "timestamp": "2026-11-27T18:42:54.503Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v21_matched_pool.py\n"
+    },
+    {
+      "path": "tools/measure_v23_route_decision.py",
+      "timestamp": "2026-11-27T19:03:51.479Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/measure_v23_route_decision.py\n"
+    },
+    {
+      "path": "tools/refine_v23_metric_risk.py",
+      "timestamp": "2026-11-27T19:06:08.300Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/refine_v23_metric_risk.py\n"
+    },
+    {
+      "path": "tools/measure_v23_route_decision.py",
+      "timestamp": "2026-11-27T19:09:39.383Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/measure_v23_route_decision.py\n"
+    },
+    {
+      "path": "tools/probe_v23_autoregressive_routes.py",
+      "timestamp": "2026-11-27T19:15:41.473Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v23_autoregressive_routes.py\n"
+    },
+    {
+      "path": "tools/build_v30_t4_pilot.py",
+      "timestamp": "2026-11-27T19:33:24.977Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/build_v30_t4_pilot.py\n"
+    },
+    {
+      "path": "spatialforge_v30/pilot.py",
+      "timestamp": "2026-11-27T19:36:22.531Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v30/pilot.py\n"
+    },
+    {
+      "path": "spatialforge_v30/pilot.py",
+      "timestamp": "2026-11-27T19:37:19.326Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v30/pilot.py\n"
+    },
+    {
+      "path": "spatialforge_v30/pilot.py",
+      "timestamp": "2026-11-27T19:38:18.860Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v30/pilot.py\n"
+    },
+    {
+      "path": "spatialforge_v30/pilot.py",
+      "timestamp": "2026-11-27T19:39:11.278Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v30/pilot.py\n"
+    },
+    {
+      "path": "tools/probe_v33_expanded_walking.py",
+      "timestamp": "2026-11-28T10:32:48.685Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v33_expanded_walking.py\n"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T10:34:32.330Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v32_joint_vehicle_refit.py\n"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-28T10:35:29.018Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_omnivla_grounding.py\n"
+    },
+    {
+      "path": "tools/probe_v38_visual_routing.py",
+      "timestamp": "2026-11-28T10:39:19.125Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v38_visual_routing.py\n"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T10:39:19.125Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v32_joint_vehicle_refit.py\n"
+    },
+    {
+      "path": "tools/probe_v41_domain_route_critic.py",
+      "timestamp": "2026-11-28T10:56:04.673Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v41_domain_route_critic.py\n"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T10:58:00.321Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v32_joint_vehicle_refit.py\n"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-28T10:59:26.108Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_omnivla_grounding.py\n"
+    },
+    {
+      "path": "tools/prepare_omnivla_grounding.py",
+      "timestamp": "2026-11-28T11:02:30.227Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_omnivla_grounding.py\n"
+    },
+    {
+      "path": "tools/probe_v49_turn_plan.py",
+      "timestamp": "2026-11-28T11:13:45.405Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v49_turn_plan.py\n"
+    },
+    {
+      "path": "tools/probe_v49_turn_plan.py",
+      "timestamp": "2026-11-28T11:14:41.197Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v49_turn_plan.py\n"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T11:24:55.711Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v32_joint_vehicle_refit.py\n"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:25:14.608Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_v52_highres_vehicle.py\n"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:28:10.923Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_v52_highres_vehicle.py\n"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T11:29:00.953Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v32_joint_vehicle_refit.py\n"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:29:14.554Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_v52_highres_vehicle.py\n"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:29:59.090Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_v52_highres_vehicle.py\n"
+    },
+    {
+      "path": "tools/prepare_v52_highres_vehicle.py",
+      "timestamp": "2026-11-28T11:34:24.717Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_v52_highres_vehicle.py\n"
+    },
+    {
+      "path": "tools/probe_v55_word_image_grounding.py",
+      "timestamp": "2026-11-28T11:37:35.208Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v55_word_image_grounding.py\n"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:02:16.325Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v57/joint.py\n"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:03:59.891Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v57/joint.py\n"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:07:40.632Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v57/joint.py\n"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:09:27.981Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v57/joint.py\n"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:10:45.938Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v57/joint.py\n"
+    },
+    {
+      "path": "spatialforge_v57/joint.py",
+      "timestamp": "2026-11-28T12:11:35.536Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM spatialforge_v57/joint.py\n"
+    },
+    {
+      "path": "tools/refresh_v57_package.py",
+      "timestamp": "2026-11-28T12:15:32.354Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/refresh_v57_package.py\n"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T15:10:37.167Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v58_multimodal_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v32_joint_vehicle_refit.py",
+      "timestamp": "2026-11-28T15:11:43.090Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v32_joint_vehicle_refit.py\n"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T15:12:44.748Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v58_multimodal_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v61_joint_language_routes.py",
+      "timestamp": "2026-11-28T15:21:49.706Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v61_joint_language_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T15:23:37.382Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v58_multimodal_routes.py\n"
+    },
+    {
+      "path": "tools/export_v60_metric_routes.py",
+      "timestamp": "2026-11-28T15:28:22.738Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/export_v60_metric_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T15:29:43.417Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v58_multimodal_routes.py\n"
+    },
+    {
+      "path": "tools/export_v60_metric_routes.py",
+      "timestamp": "2026-11-28T15:29:43.417Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/export_v60_metric_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v66_safe_route_improvement.py",
+      "timestamp": "2026-11-28T15:42:15.684Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v66_safe_route_improvement.py\n"
+    },
+    {
+      "path": "tools/prepare_v67_highres_joint_prefix.py",
+      "timestamp": "2026-11-28T15:45:39.553Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_v67_highres_joint_prefix.py\n"
+    },
+    {
+      "path": "tools/probe_v65_joint_patch_routes.py",
+      "timestamp": "2026-11-28T15:46:53.834Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v65_joint_patch_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v65_joint_patch_routes.py",
+      "timestamp": "2026-11-28T15:51:08.130Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v65_joint_patch_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v67_highres_joint_routes.py",
+      "timestamp": "2026-11-28T15:51:08.130Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v67_highres_joint_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v68_structured_route_posterior.py",
+      "timestamp": "2026-11-28T15:58:19.199Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v68_structured_route_posterior.py\n"
+    },
+    {
+      "path": "tools/probe_v68_structured_route_posterior.py",
+      "timestamp": "2026-11-28T15:59:16.711Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v68_structured_route_posterior.py\n"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T16:04:44.332Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v58_multimodal_routes.py\n"
+    },
+    {
+      "path": "tools/prepare_navigation_route_utilities.py",
+      "timestamp": "2026-11-28T16:12:55.810Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/prepare_navigation_route_utilities.py\n"
+    },
+    {
+      "path": "tools/differentiable_official_heading.py",
+      "timestamp": "2026-11-28T16:12:55.810Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/differentiable_official_heading.py\n"
+    },
+    {
+      "path": "tools/probe_v58_multimodal_routes.py",
+      "timestamp": "2026-11-28T16:15:37.639Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v58_multimodal_routes.py\n"
+    },
+    {
+      "path": "tools/probe_v65_joint_patch_routes.py",
+      "timestamp": "2026-11-28T16:21:13.534Z",
+      "applied": true,
+      "detail": "Success. Updated the following files:\nM tools/probe_v65_joint_patch_routes.py\n"
+    }
+  ]
+}

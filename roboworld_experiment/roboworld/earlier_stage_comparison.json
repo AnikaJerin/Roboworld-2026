@@ -1,0 +1,10 @@
+{
+  "episodes": 15303,
+  "identical": 8488,
+  "different": 6815,
+  "same_action_count": 15257,
+  "mean_abs_action_diff_same_length": 0.0005529900235176873,
+  "max_abs_action_diff_same_length": 0.04366735981767311,
+  "reference": "saved V93, not V116",
+  "starts_from": "saved V85 predictions"
+}

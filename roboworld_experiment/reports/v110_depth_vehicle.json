@@ -1,0 +1,78 @@
+{
+  "stages": [
+    {
+      "kind": "extent",
+      "baseline": 69.7212841593625,
+      "candidate": 69.61199606358062,
+      "additional_vehicle_gain": -0.10928809578187243,
+      "additional_overall_reweighted_public_gain": -0.04867008905139258,
+      "ci95": [
+        -0.2928897887898954,
+        0.06857433330868769
+      ],
+      "strength": 0.5,
+      "tuning": [
+        70.95487854092289,
+        70.95597064134938,
+        70.97630885020179,
+        70.87379161384325
+      ],
+      "accepted": false,
+      "fold_sources": [
+        "depth",
+        "control320",
+        "depth"
+      ]
+    },
+    {
+      "kind": "bend",
+      "baseline": 69.7212841593625,
+      "candidate": 69.92839274708308,
+      "additional_vehicle_gain": 0.20710858772058852,
+      "additional_overall_reweighted_public_gain": 0.09223322389830822,
+      "ci95": [
+        0.033948017621867096,
+        0.3741750041441898
+      ],
+      "strength": 1.0,
+      "tuning": [
+        70.95487854092289,
+        71.02955424053022,
+        71.16189406816227,
+        71.3015855482218
+      ],
+      "accepted": true,
+      "fold_sources": [
+        "depth",
+        "depth",
+        "depth"
+      ]
+    }
+  ],
+  "seconds": 203,
+  "depth_encoder": {
+    "provenance": {
+      "repo": "depth-anything/Depth-Anything-V2-Metric-Outdoor-Small-hf",
+      "revision": "fd2c22027eaf20374204f14099b8341e1925ad39",
+      "files": {
+        "config.json": {
+          "bytes": 1063,
+          "sha256": "3417ccb9df6fafe7e03c46583db7185d15e8ad4f5bbbdd28295bb06cfb132b48"
+        },
+        "preprocessor_config.json": {
+          "bytes": 437,
+          "sha256": "533b16a60445d7cab5086d39b45f92be45624b977972c62d5984d93e98366063"
+        },
+        "model.safetensors": {
+          "bytes": 99173660,
+          "sha256": "ad065c77a7421ca55159a1f0db9433397a607690f2d76bb8a6fc54b1be7a3124"
+        }
+      },
+      "source": "Public Hugging Face model repository; no executable remote code."
+    },
+    "width": 504,
+    "signature": "c235e08d5827ffa18881",
+    "inputs": "Only the episode initial RGB; no test labels or future images."
+  },
+  "scope": "Frozen outdoor metric-depth maps plus enhanced image/instruction/reference features. New absolute extent/direction models fit only outside each outer query image/group, with internal image calibration selecting depth vs no-depth control. Sequential increments on retained V109; public tuning and exact reused public audit. Hidden gain unknown."
+}

@@ -1,0 +1,7 @@
+{
+  "episodes": 128,
+  "mean_feature_cosine": 0.995272159576416,
+  "min_feature_cosine": 0.9916419386863708,
+  "max_abs_feature_difference": 0.00885631050914526,
+  "interpretation": "Bootstrap JPEGs are re-encoded, so features are not exact originals."
+}

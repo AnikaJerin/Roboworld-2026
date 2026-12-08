@@ -1,0 +1,30 @@
+{
+  "test.json": {
+    "bytes": 14720908,
+    "sha256": "53c2db0a850ae1124b4d6da4cffd049a97533c0de23fde442c3d159c846d2e96"
+  },
+  "comparison.json": {
+    "bytes": 710,
+    "sha256": "16d660f5369a185a5a2f41215410b908de71aa2274861f674264b7145916d24b"
+  },
+  "weights/action_critic.pkl": {
+    "bytes": 5474911,
+    "sha256": "b53a7d670c224d86f6db791e23f949112e98652f0943aae3fd3890948a1fb580"
+  },
+  "weights/controller.pkl": {
+    "bytes": 6232802,
+    "sha256": "d71ec627e0c1276409f54fbb14391224e856a2c35dbe7850c360498d4635612b"
+  },
+  "weights/depth_bend.pkl": {
+    "bytes": 1693915,
+    "sha256": "fc14370f34ee2bb4ea6405917c80f4bf82ee328a509ba8f4fb0c82d1fc13a2e7"
+  },
+  "weights/vehicle.pkl": {
+    "bytes": 14476570,
+    "sha256": "5642c3e58bea0919ccd4d88c6146e9cf4d6060284f203df063845027adcf2ce0"
+  },
+  "weights/visual_reference.pkl": {
+    "bytes": 531787196,
+    "sha256": "5d7417959b9681d2d6e65ccc5a3b4072522dad9569f45457cf6c66638decc315"
+  }
+}
